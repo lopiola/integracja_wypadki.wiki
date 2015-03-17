@@ -2,6 +2,7 @@
 ### Na każde konsultacje należy:
 - przygotować artefakty / rezultaty prac z ostatniego tygodnia
 - umieszczać je regularnie na wiki
+- dokumenty opatrzone datą i numerem wersji
 
 ### Na następne konsultacje:
 - opis tematu i celu pracy
