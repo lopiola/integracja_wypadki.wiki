@@ -1,0 +1,11 @@
+### Temat projektu
+Tematem projektu jest integracja różnych źródeł danych opisujących przyczyny wypadków drogowych. Temat obejmuje identyfikację reprezentatywnych źródeł i zebranie z nich danych, sprowadzenie ich do wspólnej reprezentacji a następnie poddanie tak przetworzonych danych wieloprzekrojowej analizie, skupiającej się przede wszystkim na możliwych przyczynach wypadków. 
+
+### Cel projektu
+Głównym celem projektu jest analiza danych na temat wypadków drogowych pod kątem prawdopodobnych przyczyn. 
+
+Można wyróżnić kilka pomniejszych celów, których realizacja będzie konieczna w ramach projektu. Pierwszym z nich jest zgromadzenie danych na temat wypadków drogowych, pochodzących z reprezentatywnych źródeł. Obszarami, na których będziemy chcieli się skupić są Polska, Europa Zachodnia, USA i Kanada. Celem naszym jest znalezienie danych godnych zaufania, możliwie pełnych i obszernych oraz analiza informacji jakie te dane nam dostarczają. Aby umożliwić dalszą pracę z danymi pochodzącymi z różnych źródeł, konieczne będzie sprowadzenie ich do wspólnej reprezentacji danych, pozwalającej na 
+
+Kolejnym celem stawianym w projekcie jest umożliwienie wnioskowania o przyczynach wypadków. Dane takie mogą być dostępne bezpośrednio, w przeciwnym razie konieczna będzie identyfikacja i selekcja kryteriów, pozwalających na przeprowadzenie wnioskowania w tym zakresie.
+
+Ostatecznie celem projektu będzie przeprowadzenie analiz danych na wielu płaszczyznach z wykorzystaniem określonych wcześniej kryteriów. Pozwoli to zarówno na identyfikację możliwych przyczyn poszczególnych wypadków jak i wyciągnięcie wniosków co do ogólnych przyczyn wypadków i okoliczności zwiększających ryzyko ich wystąpienia.
