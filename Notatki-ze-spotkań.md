@@ -1,3 +1,28 @@
+# 23.03.2015
+
+### Dane
+- wykorzystać dane z Wielkiej Brytanii i USA
+- ograniczyć się do wypadków śmiertelnych
+- wysłać wniosek o dane, w wypadku opóźnień wykorzystać dane zagregowane z Polski do porównań
+
+### Prezentacja na następne zajęcia
+- 10 minut
+- prezentacja tematu
+- sposób podejścia do problemu (schemat integracji)
+- potencjalne czynniki (kryteria) analizy danych
+- aspekty techniczne
+   - źródła danych
+   - narzędzia konwersji
+   - wybrana baza danych
+   - narzędzia statystyczne (metody statystyczne, kategorie lub przykłady analiz)
+   - sposób prezentacji danych
+
+### Plan pracy
+- rozpisać zadania
+- przypisać tygodnie
+- założyć dwutygodniowy margines bezpieczeństwa
+- zidentyfikować ryzyka
+
 # 16.03.2015
 ### Na każde konsultacje należy:
 - przygotować artefakty / rezultaty prac z ostatniego tygodnia
