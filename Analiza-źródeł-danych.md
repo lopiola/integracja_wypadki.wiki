@@ -51,13 +51,25 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
         * http://www.nhtsa.gov/NASS
         * ftp://ftp.nhtsa.dot.gov/NASS/
         * Losowe próbki danych na temat wypadków o różnych skutkach (od małych po śmiertelne). Około 5'000 wypadków rocznie jest dokładnie badanych i dane są publikowane. Dane są zanonimizowane.
-        * dostępne atrybuty:
+        * Dostępne atrybuty (m. in.):
             * 
     * NHTSA: Fatality Analysis Reporting System (FARS)
         * http://www.nhtsa.gov/FARS
         * ftp://ftp.nhtsa.dot.gov/FARS/
         * Wypadki, w wyniku których odnotowano przynajmniej jedną ofiarę śmiertelną (max. w ciągu 30 dni po wypadku). 
         * Od roku 1975 zebrano dane z wypadków w trzech typach dokumentów: Accident, Vehicle, Person.
-        * Od roku 2010 
+        * Od roku 2010 dodano wiele nowych dokuemntów: Peperwork, Cevent, Vevent, Vsoe, Distract, Factor, Drimpair, Nmimpair, Maneuver, Nmprior, Nmcrash, Safetyeq, Violatn, Vision, Damage, Vindecode (2013).
+        * Dostępne atrybuty (m. in.):
+            * szczegółowe dane o biorących udział w wypadku
+            * szczegółowe dane o pojazdach
+            * miejsce
+            * data
+            * rodzaj wypadku
+            * sposób dojścia do wypadku
+            * szczegóły drogi (rodzaj, odl. od skrzyżowania etc)
+            * oświetlenie
+            * pogoda
+            * pijani kierowcy
+
 
 ### Kryteria analizy
