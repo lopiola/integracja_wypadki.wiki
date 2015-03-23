@@ -76,6 +76,7 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
             * oświetlenie
             * pogoda
             * pijani kierowcy
+    * Kanada - nie znaleziono publicznie dostępnych zestawów danych
 
 
 ### Kryteria analizy
