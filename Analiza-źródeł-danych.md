@@ -29,7 +29,7 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
             * nadmierna prędkość
 2. Europa Zachodnia
     * CARE
-        * http://ec.europa.eu/idabc/en/document/2281/5926.html , 
+        * http://ec.europa.eu/idabc/en/document/2281/5926.html , http://ec.europa.eu/transport/road_safety/specialist/statistics/index_en.htm
         * Zawiera dane dostarczane przez odpowiednie instytucje ze wszystkich krajów Unii Europejskiej w postaci przetworzonej do wspólnego formatu 
         * Dostęp bezpośrednio do bazy niestety nie jest możliwy, dla wiadomości publicznej dostępne są tylko wybrane zbiorcze statystyki
     * Wielka Brytania 
