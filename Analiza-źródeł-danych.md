@@ -27,5 +27,23 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
                 * “ciężkość” wypadku (śmiertelny, cięzki, lekki)
             * obecność alkoholu u sprawcy
             * nadmierna prędkość
+2. Europa Zachodnia
+    * CARE
+        * http://ec.europa.eu/idabc/en/document/2281/5926.html , 
+        * Zawiera dane dostarczane przez odpowiednie instytucje ze wszystkich krajów Unii Europejskiej w postaci przetworzonej do wspólnego formatu 
+        * Dostęp bezpośrednio do bazy niestety nie jest możliwy, dla wiadomości publicznej dostępne są tylko wybrane zbiorcze statystyki
+    * Wielka Brytania 
+        * http://data.gov.uk/dataset/road-accidents-safety-data
+        * Dane z wypadków na drogach publicznych, zgłoszonych na policję i odnotowanych przy wykorzystaniu  formularza STATS19.
+        * Dane dostępne dla lat 1979 - 2013
+        * Dane obejmują m.in.:
+            * okoliczności wypadku
+            * typy pojazdów (marka i model)
+            * dane o ofiarach
+            * informacje o poziomie alkoholu w wydychanym powietrzu           
+    * Belgia-Flandria
+        * http://fimi.ua.ac.be/data/
+        * Dane zebrane przez National Institute of Statistics (NIS)
+        * Obejmują lata 1991 - 2013 i tylko jeden region. Wydaje się, że jest to zbyt mocne ograniczenie.
 
 ### Kryteria analizy
