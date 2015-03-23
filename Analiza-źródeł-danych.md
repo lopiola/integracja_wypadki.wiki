@@ -50,9 +50,15 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
     * NHTSA: National Automotive Sampling System (NASS) - Crashworthiness Data System (CDS)
         * http://www.nhtsa.gov/NASS
         * ftp://ftp.nhtsa.dot.gov/NASS/
-        * Losowe próbki danych na temat wypadków o różnych skutkach (od małych po śmiertelne). Około 5'000 wypadków rocznie jest dokładnie badanych i dane są publikowane. Dane są zanonimizowane.
+        * Losowe próbki danych na temat wypadków o różnych skutkach (od małych po śmiertelne). Około 5'000 przekrojowo wybranych wypadków rocznie jest dokładnie badanych i dane są publikowane. Dane są zanonimizowane.
         * Dostępne atrybuty (m. in.):
-            * 
+            * powaga wypadku (obrażenia, ilość rannych)
+            * pijani kierowcy
+            * data
+            * udział narkotyków
+            * rodzaj wypadku
+            * dane nt. pojazdów, wyposażenie
+            * brak danych o pogodzie, miejscu zdarzenia
     * NHTSA: Fatality Analysis Reporting System (FARS)
         * http://www.nhtsa.gov/FARS
         * ftp://ftp.nhtsa.dot.gov/FARS/
