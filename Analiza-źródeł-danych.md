@@ -46,4 +46,18 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
         * Dane zebrane przez National Institute of Statistics (NIS)
         * Obejmują lata 1991 - 2013 i tylko jeden region. Wydaje się, że jest to zbyt mocne ograniczenie.
 
+3. USA i Kanada
+    * NHTSA: National Automotive Sampling System (NASS) - Crashworthiness Data System (CDS)
+        * http://www.nhtsa.gov/NASS
+        * ftp://ftp.nhtsa.dot.gov/NASS/
+        * Losowe próbki danych na temat wypadków o różnych skutkach (od małych po śmiertelne). Około 5'000 wypadków rocznie jest dokładnie badanych i dane są publikowane. Dane są zanonimizowane.
+        * dostępne atrybuty:
+            * 
+    * NHTSA: Fatality Analysis Reporting System (FARS)
+        * http://www.nhtsa.gov/FARS
+        * ftp://ftp.nhtsa.dot.gov/FARS/
+        * Wypadki, w wyniku których odnotowano przynajmniej jedną ofiarę śmiertelną (max. w ciągu 30 dni po wypadku). 
+        * Od roku 1975 zebrano dane z wypadków w trzech typach dokumentów: Accident, Vehicle, Person.
+        * Od roku 2010 
+
 ### Kryteria analizy
