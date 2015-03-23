@@ -15,17 +15,17 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
         * Z informacji na stronie wynika, że dane powinny być rzetelne i pełne.
         * Kroki konieczne do otrzymania pełnego dostępu można znaleźć [tutaj].(http://www.obserwatoriumbrd.pl/pl/rejestracja/zasady_udostepniania)
         * Wnioskując po wersji demo mapy interaktywnej, w hurtowni danych dostępne powinny być przynajmniej następujące informacje na temat wypadków:
-             * miejsce
-             * czas
-             * droga (numer, rodzaj)
-             * obszar zabudowany/niezabudowany
-             * informacje o uczestnikach i ofiarach wypadku
-                 * wiek
-                 * płeć
-                 * pojazd
-                 * obrażenia
-                 * “ciężkość” wypadku (śmiertelny, cięzki, lekki)
-             * obecność alkoholu u sprawcy
-             * nadmierna prędkość
+            * miejsce
+            * czas
+            * droga (numer, rodzaj)
+            * obszar zabudowany/niezabudowany
+            * informacje o uczestnikach i ofiarach wypadku
+                * wiek
+                * płeć
+                * pojazd
+                * obrażenia
+                * “ciężkość” wypadku (śmiertelny, cięzki, lekki)
+            * obecność alkoholu u sprawcy
+            * nadmierna prędkość
 
 ### Kryteria analizy
