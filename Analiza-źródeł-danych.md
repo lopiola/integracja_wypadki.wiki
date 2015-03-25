@@ -101,11 +101,11 @@ Z dodatkowych informacji istotnych dla realizacji projektu należy zaznaczyć, �
 Paczka danych z lat 1979 - 2004 zawiera następującą ilość danych:
 * 6224198 wypadków
 * 8264687 ofiar
-* 10981969 pojazdów
+* 10981968 pojazdów
 Paczka danych z lat 2005 - 2013 zawiera następującą ilość danych: 
-* 1494276 wypadków
-* 2022244 ofiar
-* 2735899 pojazdów
+* 1494275 wypadków
+* 2022243 ofiar
+* 2735898 pojazdów
 
 Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmiertelnych
 
