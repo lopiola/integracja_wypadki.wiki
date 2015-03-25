@@ -82,13 +82,14 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
 
 **Ogólne informacje**
 
-Zbiór danych z Wielkiej Brytanii to dane policyjne z wypadków na drogach publicznych, zgłoszonych i odnotowanych przez formularz STATS19 wypełnianych przez funkcjonariuszy przy zgłoszeniu zdarzenia. Dane są dostępne pod adresem http://data.gov.uk/dataset/road-accidents-safety-data. Obejmują okres 1979 - 2013r. i są dostępne w dwóch paczkach, osobno dane dla lat 1979 - 2004 i 2005 - 2013.
+Zbiór danych z Wielkiej Brytanii to dane policyjne z wypadków na drogach publicznych, zgłoszonych i odnotowanych przez [formularz STATS19](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/230590/stats19.pdf), który jest wypełniany przez funkcjonariuszy przy zgłoszeniu zdarzenia. Dane są dostępne pod adresem http://data.gov.uk/dataset/road-accidents-safety-data. Obejmują okres 1979 - 2013r. i są dostępne w dwóch paczkach, osobno dane dla lat 1979 - 2004 i 2005 - 2013.
 
 **Format danych**
-Dane są dostępne w postaci plików csv. Każda paczka danych zawiera trzy pliki csv zawierające komplet danych opisujących wypadek:
-- Accident
-- Casualty
-- Vehicle
 
+Dane są dostępne w postaci plików csv. Każda paczka danych zawiera trzy pliki csv zawierające komplet danych opisujących wypadek:
+- _Accident_ - dane ogólne na temat okoliczności wypadku
+- _Casualty_ - dane na temat ofiar wypadku i ich obrażeń, połączone logicznie z plikiem accident poprzez atrybut ACC_Index, który jednoznacznie identyfikuje wypadek. Dla jednego wypadku możemy mieć kilka wpisów w pliku casualty, jeżeli była więcej niż jedna osoba poszkodowana.
+- _Vehicle_ - dane na temat pojazdów, które brały udział w kolizji i ich obrażeń, połączone logicznie z plikiem accident poprzez atrybut ACC_Index. Dla jednego wypadku możemy mieć kilka wpisów w pliku vehicle.
+Pierwsza linijka każdego z plików zawiera nazwy atrybutów.
 
 ### Kryteria analizy
