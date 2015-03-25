@@ -7,7 +7,7 @@ Niniejszy dokument ma na celu podsumowanie informacji na temat źródeł danych,
 Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polska, Europa Zachodnia, USA, Kanada
 
 1. Polska
-    * Polskie Obserwatorium Ruchu Drogowego (PORD)
+    * Polskie Obserwatorium Bezpieczeństwa Ruchu Drogowego (POBR)
         * http://www.obserwatoriumbrd.pl/pl/
         * System składa się z dwóch części: hurtowni danych i portalu informacyjnego z interaktywną mapą do przeglądania danych z hurtowni.
         * Dostęp jest ograniczony - bez rejestracji możliwy jedynie dostęp do wersji demo interaktywnej mapy oraz części zbiorczych statystyk. 
