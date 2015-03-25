@@ -96,4 +96,17 @@ Nazwy atrybutów oraz ich wartości są przeniesione bezpośrednio z [formularza
 
 Z dodatkowych informacji istotnych dla realizacji projektu należy zaznaczyć, że dane dotyczące części atrybutów mogą być niedostępne (lub nie dotyczyć danego wypadku), wartość takiego atrybutu jest wtedy równa -1. Zgodnie z decyzją projektową ograniczenia się do wypadków śmiertelnych jest istotna również możliwość przefiltrowania danych i wybrania wyłącznie wypadków śmiertelnych. Jest to możliwe dzięki polu Casualty_Severity (ciężkość wypadku) w pliku dotyczącym ofiar wypadku, które może przyjmować jedną z trzech wartości: fatal, serious i slight (śmiertelny, poważny, lekki).
 
+**Ilość danych**
+
+Paczka danych z lat 1979 - 2004 zawiera następującą ilość danych:
+* 6224198 wypadków
+* 8264687 ofiar
+* 10981969 pojazdów
+Paczka danych z lat 2005 - 2013 zawiera następującą ilość danych: 
+* 1494276 wypadków
+* 2022244 ofiar
+* 2735899 pojazdów
+
+Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmiertelnych
+
 ### Kryteria analizy
