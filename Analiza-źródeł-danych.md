@@ -2,7 +2,7 @@
 
 Niniejszy dokument ma na celu podsumowanie informacji na temat źródeł danych, które będziemy mogli wykorzystać w projekcie. Charakterystyka dokumentów obejmuje zakres danych, możliwe problemy z ich otrzymaniem i wykorzystaniem a także zawartość danych - informacje o wypadkach, jakie można znaleźć w opisywanych danych. Dokument zawiera również wstępną definicję kryteriów, w ramach których będziemy analizować przyczyny wypadków drogowych, z uwzględnieniem informacji o źródłach.
 
-### Źródła danych
+### Przegląd źródeł danych
 
 Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polska, Europa Zachodnia, USA, Kanada
 
@@ -77,6 +77,18 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
             * pogoda
             * pijani kierowcy
     * Kanada - nie znaleziono publicznie dostępnych zestawów danych
+
+### Dane z Wielkiej Brytanii
+
+**Ogólne informacje**
+
+Zbiór danych z Wielkiej Brytanii to dane policyjne z wypadków na drogach publicznych, zgłoszonych i odnotowanych przez formularz STATS19 wypełnianych przez funkcjonariuszy przy zgłoszeniu zdarzenia. Dane są dostępne pod adresem http://data.gov.uk/dataset/road-accidents-safety-data. Obejmują okres 1979 - 2013r. i są dostępne w dwóch paczkach, osobno dane dla lat 1979 - 2004 i 2005 - 2013.
+
+**Format danych**
+Dane są dostępne w postaci plików csv. Każda paczka danych zawiera trzy pliki csv zawierające komplet danych opisujących wypadek:
+- Accident
+- Casualty
+- Vehicle
 
 
 ### Kryteria analizy
