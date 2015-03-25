@@ -82,14 +82,18 @@ Głównymi obszarami zainteresowania przy szukaniu źródeł danych były: Polsk
 
 **Ogólne informacje**
 
-Zbiór danych z Wielkiej Brytanii to dane policyjne z wypadków na drogach publicznych, zgłoszonych i odnotowanych przez [formularz STATS19](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/230590/stats19.pdf), który jest wypełniany przez funkcjonariuszy przy zgłoszeniu zdarzenia. Dane są dostępne pod adresem http://data.gov.uk/dataset/road-accidents-safety-data. Obejmują okres 1979 - 2013r. i są dostępne w dwóch paczkach, osobno dane dla lat 1979 - 2004 i 2005 - 2013.
+Zbiór danych z Wielkiej Brytanii to dane policyjne z wypadków na drogach publicznych, zgłoszonych i odnotowanych przez [formularz STATS19](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/230590/stats19.pdf), który jest wypełniany przez funkcjonariuszy przy zgłoszeniu zdarzenia. Dane są dostępne pod adresem http://data.gov.uk/dataset/road-accidents-safety-data. Geograficznie dane obejmują Anglię, Walię i Szkocję zaś czasowo obejmują okres 1979 - 2013r. 
 
 **Format danych**
 
-Dane są dostępne w postaci plików csv. Każda paczka danych zawiera trzy pliki csv zawierające komplet danych opisujących wypadek:
+Dane są dostępne w dwóch paczkach, osobno dane dla lat 1979 - 2004 i 2005 - 2013, w postaci plików csv. Każda paczka danych zawiera trzy pliki csv zawierające komplet danych opisujących wypadek:
 - _Accident_ - dane ogólne na temat okoliczności wypadku
 - _Casualty_ - dane na temat ofiar wypadku i ich obrażeń, połączone logicznie z plikiem accident poprzez atrybut ACC_Index, który jednoznacznie identyfikuje wypadek. Dla jednego wypadku możemy mieć kilka wpisów w pliku casualty, jeżeli była więcej niż jedna osoba poszkodowana.
 - _Vehicle_ - dane na temat pojazdów, które brały udział w kolizji i ich obrażeń, połączone logicznie z plikiem accident poprzez atrybut ACC_Index. Dla jednego wypadku możemy mieć kilka wpisów w pliku vehicle.
 Pierwsza linijka każdego z plików zawiera nazwy atrybutów.
+
+Nazwy atrybutów oraz ich wartości są przeniesione bezpośrednio z [formularza STATS19](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/230590/stats19.pdf). Pozwala to na interpretację kodów wartości zawartych w plikach i na ich translację na wartości zrozumiałe dla człowieka. Przedstawiony powyżej podział na trzy pliki odzwierciedla podział formularza na analogiczne trzy części. 
+
+Z dodatkowych informacji istotnych dla realizacji projektu należy zaznaczyć, że dane dotyczące części atrybutów mogą być niedostępne (lub nie dotyczyć danego wypadku), wartość takiego atrybutu jest wtedy równa -1. Zgodnie z decyzją projektową ograniczenia się do wypadków śmiertelnych jest istotna również możliwość przefiltrowania danych i wybrania wyłącznie wypadków śmiertelnych. Jest to możliwe dzięki polu Casualty_Severity (ciężkość wypadku) w pliku dotyczącym ofiar wypadku, które może przyjmować jedną z trzech wartości: fatal, serious i slight (śmiertelny, poważny, lekki).
 
 ### Kryteria analizy
