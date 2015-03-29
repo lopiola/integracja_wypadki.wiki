@@ -32,7 +32,7 @@ Prawdopodobieństwo wystąpienia oraz wpływ na projekt podane w skali 1-5
 
 **Ryzyko:** Problem z uzyskaniem części danych  
 **Opis:** Otrzymanie danych z POBR jest uzależnione od fizycznej osoby, która musi przydzielić możliwość pełnego dostępu do danych po wcześniejszym otrzymaniu stosownego pisma. Procedura taka może za długo trwać i nie zdążymy uwzględnić tych danych w projekcie.  
-Prawdopodobieństwo wystąpienia: 4  
+**Prawdopodobieństwo wystąpienia:** 4  
 **Wpływ na projekt:** 2  
 **Rozwiązanie:** Praca z danymi dostępnymi i uwzględnienie niedostępnych danych w postaci statystyk    
 
@@ -44,8 +44,8 @@ Prawdopodobieństwo wystąpienia: 4
 
 **Ryzyko:** Duża ilość brakujących danych  
 **Opis:** Wiele przydatnych informacji może brakować dla części danych. Część ta może się okazać bardzo duża  
-Prawdopodobieństwo wystąpienia: 3  
-Wpływ na projekt: 2  
+**Prawdopodobieństwo wystąpienia:** 3  
+**Wpływ na projekt:** 2  
 **Rozwiązanie:** Problem brakujących danych jest trudny do zwalczenia, gdyż nie ma możliwości uzupełnienia ich wszystkich, należy więc w taki sposób zaprojektować analizy aby uwzględnić możliwość braku niektórych danych.  
 
 **Ryzyko:** Duża ilość danych  
