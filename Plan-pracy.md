@@ -30,26 +30,26 @@ Statystyczna analiza danych w celu wyłonienia możliwych przyczyn wypadku, zgod
 
 Prawdopodobieństwo wystąpienia oraz wpływ na projekt podane w skali 1-5
 
-Ryzyko: Problem z uzyskaniem części danych
-Opis: Otrzymanie danych z POBR jest uzależnione od fizycznej osoby, która musi przydzielić możliwość pełnego dostępu do danych po wcześniejszym otrzymaniu stosownego pisma. Procedura taka może za długo trwać i nie zdążymy uwzględnić tych danych w projekcie.
-Prawdopodobieństwo wystąpienia: 4
-Wpływ na projekt: 2
-Rozwiązanie: Praca z danymi dostępnymi i uwzględnienie niedostępnych danych w postaci statystyk
+**Ryzyko:** Problem z uzyskaniem części danych  
+**Opis:** Otrzymanie danych z POBR jest uzależnione od fizycznej osoby, która musi przydzielić możliwość pełnego dostępu do danych po wcześniejszym otrzymaniu stosownego pisma. Procedura taka może za długo trwać i nie zdążymy uwzględnić tych danych w projekcie.  
+Prawdopodobieństwo wystąpienia: 4  
+**Wpływ na projekt:** 2  
+**Rozwiązanie:** Praca z danymi dostępnymi i uwzględnienie niedostępnych danych w postaci statystyk    
 
-Ryzyko: Problem z ustaleniem wspólnego formatu danych
-Opis: Dane, z których korzystamy, pochodzą z bardzo różnych źródeł, mają różną semantykę i format. Może się okazać niezwykle trudne stworzenie wspólnego formatu danych dla tych źródeł, które jednocześnie będzie maksymalnie wykorzystywał dane w nich dostępne
-Prawdopodobieństwo wystąpienia: 4
-Wpływ na projekt: 4
-Rozwiązanie: W razie konieczności zawężenie wspólnego formatu danych i w konsekwencji utrata części danych z niektórych źródeł
+**Ryzyko:** Problem z ustaleniem wspólnego formatu danych  
+**Opis:** Dane, z których korzystamy, pochodzą z bardzo różnych źródeł, mają różną semantykę i format. Może się okazać niezwykle trudne stworzenie wspólnego formatu danych dla tych źródeł, które jednocześnie będzie maksymalnie wykorzystywał dane w nich dostępne  
+**Prawdopodobieństwo wystąpienia:** 4  
+**Wpływ na projekt:** 4  
+**Rozwiązanie:** W razie konieczności zawężenie wspólnego formatu danych i w konsekwencji utrata części danych z niektórych źródeł  
 
-Ryzyko: Duża ilość brakujących danych
-Opis: Wiele przydatnych informacji może brakować dla części danych. Część ta może się okazać bardzo duża
-Prawdopodobieństwo wystąpienia: 3
-Wpływ na projekt: 2
-Rozwiązanie: Problem brakujących danych jest trudny do zwalczenia, gdyż nie ma możliwości uzupełnienia ich wszystkich, należy więc w taki sposób zaprojektować analizy aby uwzględnić możliwość braku niektórych danych.
+**Ryzyko:** Duża ilość brakujących danych  
+**Opis:** Wiele przydatnych informacji może brakować dla części danych. Część ta może się okazać bardzo duża  
+Prawdopodobieństwo wystąpienia: 3  
+Wpływ na projekt: 2  
+**Rozwiązanie:** Problem brakujących danych jest trudny do zwalczenia, gdyż nie ma możliwości uzupełnienia ich wszystkich, należy więc w taki sposób zaprojektować analizy aby uwzględnić możliwość braku niektórych danych.  
 
-Ryzyko: Duża ilość danych
-Opis: Źródła danych, z którymi będziemy pracować w projekcie zawierają dużo danych.
-Prawdopodobieństwo wystąpienia: 4
-Wpływ na projekt: 2
-Rozwiązanie: Duża ilość danych jest z jednej strony dobra gdyż pozwala stwierdzić reprezentatywność analiz i rozważyć wiele przypadków, może być jednak kłopotliwa w przeprowadzaniu analiz. Należy dobrze zaprojektować bazę danych i ograniczyć się do przechowywania tych atrybutów, które będą naprawdę przydatne w analizie. Analizy musza brać pod uwagę ilość danych i np. ograniczać się do analizowania w danym momencie danych z jednego roku.
+**Ryzyko:** Duża ilość danych  
+**Opis:** Źródła danych, z którymi będziemy pracować w projekcie zawierają dużo danych.  
+**Prawdopodobieństwo wystąpienia:** 4  
+**Wpływ na projekt:** 2  
+**Rozwiązanie:** Duża ilość danych jest z jednej strony dobra gdyż pozwala stwierdzić reprezentatywność analiz i rozważyć wiele przypadków, może być jednak kłopotliwa w przeprowadzaniu analiz. Należy dobrze zaprojektować bazę danych i ograniczyć się do przechowywania tych atrybutów, które będą naprawdę przydatne w analizie. Analizy musza brać pod uwagę ilość danych i np. ograniczać się do analizowania w danym momencie danych z jednego roku.  
