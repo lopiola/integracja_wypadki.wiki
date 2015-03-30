@@ -1,4 +1,6 @@
-1. Temat i cel projektu
+1. Temat i cel projektu:
    * [wersja 0.1](Temat-i-cel-0.1) - 22.03.2015
-2. Analiza źródeł
+2. Analiza źródeł:
    * [wersja 0.1](Analiza-źródeł-danych) - 23.03.2015
+3. Prezentacja I:
+   * https://docs.google.com/presentation/d/1TsBDQ_nW4wKtsb2NoxGgampSgaQKRVAgQQEulII4dJU/edit?usp=sharing
