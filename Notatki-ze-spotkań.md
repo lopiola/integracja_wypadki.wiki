@@ -1,3 +1,8 @@
+# 30.03.2015
+- dopracować harmonogram
+- dopracować dokładne kryteria analizy
+- uściślić technologie i narzędzia
+
 # 23.03.2015
 
 ### Dane
