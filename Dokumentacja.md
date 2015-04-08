@@ -6,3 +6,5 @@
    * https://docs.google.com/presentation/d/1TsBDQ_nW4wKtsb2NoxGgampSgaQKRVAgQQEulII4dJU/edit?usp=sharing
 4. Plan prac:
    * [wersja 0.1](Plan-pracy) - 22.03.2015
+5. Kryteria analizy
+   * [wersja 0.1](Kryteria-analizy) - 12.04.2015
