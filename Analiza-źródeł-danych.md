@@ -109,4 +109,73 @@ Paczka danych z lat 2005 - 2013 zawiera następującą ilość danych:
 
 Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmiertelnych
 
-### Kryteria analizy
+**Atrybuty**
+
+***Szczegóły dot. wypadku***
+* typ drogi
+   * rondo
+   * droga jednokierunkowa
+   * jezdnia podwójna
+   * jezdnia pojedyncza
+   * droga dojazdowa
+   * nieznany
+* ograniczenie prędkości na drodze
+* szczegóły dot. skrzyżowania (np. dalej niż 20 metrów od skrzyżowania, na rondzie, na wyjeździe z drogi prywatnej)
+* sposób kierowania ruchem (dla wypadków na skrzyżowaniu)
+* szczegóły dot. przejścia dla pieszych i kontroli nad nim (np. dalej niż 50m od najbliższego przejścia, czy na przejściu kontrola osób autoryzowanych)
+* rodzaj przejścia dla pieszych
+* pogoda 
+   * dobra, bez porywistego wiatru
+   * deszcz, bez porywistego wiatru
+   * śnieg, bez porywistego wiatru
+   * dobra, porywisty wiatr
+   * deszcz, porywisty wiatr
+   * śnieg, porywisty wiatr
+   * mgła
+   * inne
+   * nieznane
+* stan nawierzchni
+   * sucha
+   * mokra/wilgotna
+   * śnieg
+   * mróz/lód
+   * zalana (powyżej 3cm wody)
+* światło
+   * światło dzienne
+   * ciemność, oświetlenie, zapalone
+   * ciemność, oświetlenie, nie zapalone
+   * ciemność, brak oświetlenia
+   * ciemność, brak danych co do oświetlenia
+* warunki nadzwyczajne (np. niedziałające światła, roboty na drodze, uszkodzona nawierzchnia)
+* zagrożenia na jezdni (np. obiekty na jezdni, udział w poprzedzającym wypadku, pieszy na jezdni, zwierzę na jezdni)
+* Obecność policjanta na miejscu wypadku
+
+***Szczegóły dot. pojazdu i kierowcy***
+* kierownica po lewej stronie
+* typ samochodu (podział na 10 kategorii)
+* holowanie i pojazdy przegubowe
+* wiek kierowcy
+* kod pocztowy kierowcy
+* ucieczka z miejsca zdarzenia (hit and run)
+* płeć kierowcy
+* umiejscowienie pojazdu w momencie zderzenia (np. na głównej drodze, na pasie dla tramwajów, autobusów lub rowerów)
+* umiejscowienie pojazdu na skrzyżowaniu (np. w odległości ponad 20m, wjeżdżający na skrzyżowanie, zjeżdżający, wjeżdżający na rondo, zjeżdżający z głównej drogi lub wjeżdżający na nią, na środku skrzyżowania)
+* wykonywany manewr (np. cofanie, zaparkowany, zatrzymany, zatrzymywanie się, skręcanie, zawracanie)
+* obiekt uderzony na jezdni (np. poprzedni wypadek, zaparkowany pojazd, most, otwarte drzwi pojazdu, krawężnik)
+* miejsce zjazdu z jezdni
+* pierwszy obiekt uderzony poza jezdnią (np. znak drogowy, latarnia, drzewo)
+* pierwsze miejsce uderzenia
+   * przód
+   * tył
+   * lewy bok
+   * prawy bok
+* powód podróży
+   * w ramach pracy
+   * do/z pracy
+   * wiezienie dziecka do/ze szkoły
+   * inne
+   * nieznane
+
+***Szczegóły dot. ofiar***
+
+ 
