@@ -170,12 +170,11 @@ Engine_Capacity_(CC),Propulsion_Code,Age_of_Vehicle,Driver_IMD_Decile,
 * typ samochodu (podział na 10 kategorii)
 * pojemność silnika
 * kod napędu (propulsion code)
-* dirver IMD decile (?)
 * pojazdy z naczepami i przegubowe
 * wiek kierowcy
 * kod pocztowy kierowcy
 * ucieczka z miejsca zdarzenia (hit and run)
-* test alkoholu w wydychanym powietrzu u kierowcy
+* test alkoholu w wydychanym powietrzu u kierowcy (?)
    * nie dotyczy
    * pozytywny
    * nie proszony o test
