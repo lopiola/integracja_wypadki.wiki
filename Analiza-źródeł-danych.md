@@ -175,7 +175,39 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
    * wiezienie dziecka do/ze szkoły
    * inne
    * nieznane
+* kierunek jazdy pojazdu, 10 możliwości, włączając samochód zaparkowany
 
-***Szczegóły dot. ofiar***
-
+***Szczegóły dot. poszkodowanych***
+* w którym pojeździe znajdowała się ofiara
+* kod pocztowy
+* płeć
+* typ poszkodowanego
+   * kierowca
+   * pasażer
+   * pieszy
+* wiek poszkodowanego
+* powaga obrażeń
+   * lekkie
+   * poważne
+   * śmiertelne
+* umiejscowienie pieszego (np. na jezdni, na pasach, na krawężniku, na wysepce centralnej)
+* kierunek podążania pieszego, podobnie jak dla pojazdów 10 możliwości, łącznie z nieruchomym pieszym
+* ruch pieszego względem pojazdu
+* czy pieszy był pracownikiem utrzymania dróg (road maintenance worker)
+* czy kierujący rowerem miał na sobie kask
+* na którym siedzeniu znajdował się pasażer
+   * przednie
+   * tylnie
+* szczegóły pasażera autokaru lub autobusu
+   * poszkodowany nie był pasażerem autobusu
+   * pasażer wsiadał
+   * pasażer wysiadał
+   * pasażer stał
+   * pasażer siedział
+* pasy bezpieczeństwa
+   * nie dotyczy
+   * założone, potwierdzone niezależnie 
+   * założone , nie potwierdzone niezależnie
+   * nie założone
+   * brak danych
  
