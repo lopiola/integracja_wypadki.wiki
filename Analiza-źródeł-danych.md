@@ -153,16 +153,30 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
 ***Szczegóły dot. pojazdu i kierowcy***
 * kierownica po lewej stronie
 * typ samochodu (podział na 10 kategorii)
-* holowanie i pojazdy przegubowe
+* pojazdy z naczepami i przegubowe
 * wiek kierowcy
 * kod pocztowy kierowcy
 * ucieczka z miejsca zdarzenia (hit and run)
+* test alkoholu w wydychanym powietrzu u kierowcy
+   * nie dotyczy
+   * pozytywny
+   * nie proszony o test
+   * nie zgodził się na test
+   * nie było kontaktu z kierowcą w momencie wypadku
+   * nie podano (powody zdrowotne)
 * płeć kierowcy
 * umiejscowienie pojazdu w momencie zderzenia (np. na głównej drodze, na pasie dla tramwajów, autobusów lub rowerów)
 * umiejscowienie pojazdu na skrzyżowaniu (np. w odległości ponad 20m, wjeżdżający na skrzyżowanie, zjeżdżający, wjeżdżający na rondo, zjeżdżający z głównej drogi lub wjeżdżający na nią, na środku skrzyżowania)
 * wykonywany manewr (np. cofanie, zaparkowany, zatrzymany, zatrzymywanie się, skręcanie, zawracanie)
 * obiekt uderzony na jezdni (np. poprzedni wypadek, zaparkowany pojazd, most, otwarte drzwi pojazdu, krawężnik)
 * miejsce zjazdu z jezdni
+* poślizg i dachowanie
+   * brak poślizgu, dachowania, jack-knifingu (złożenie się samochodu z naczepą na kształt scyzoryka)
+   * poślizg
+   * poślizg i dachowanie
+   * jack-knifing
+   * jack-knifing i dachowanie
+   * dachowanie
 * pierwszy obiekt uderzony poza jezdnią (np. znak drogowy, latarnia, drzewo)
 * pierwsze miejsce uderzenia
    * przód
