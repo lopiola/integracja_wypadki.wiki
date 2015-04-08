@@ -112,6 +112,14 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
 **Atrybuty**
 
 ***Szczegóły dot. wypadku***
+* data i godzina
+* dzień tygodnia
+* miejsce wypadku (długość i szerokość geograficzna lub współrzędne OSGR)
+* szczegóły dróg (pierwszej i drugiej)
+   * klasa drogi
+   * numer drogi
+* liczba ofiar
+* liczba pojazdów
 * typ drogi
    * rondo
    * droga jednokierunkowa
