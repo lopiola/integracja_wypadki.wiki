@@ -115,6 +115,10 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
 * data i godzina
 * dzień tygodnia
 * miejsce wypadku (długość i szerokość geograficzna lub współrzędne OSGR)
+* powaga wypadku
+   * lekki
+   * poważny
+   * śmiertelny
 * szczegóły dróg (pierwszej i drugiej)
    * klasa drogi
    * numer drogi
@@ -157,10 +161,16 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
 * warunki nadzwyczajne (np. niedziałające światła, roboty na drodze, uszkodzona nawierzchnia)
 * zagrożenia na jezdni (np. obiekty na jezdni, udział w poprzedzającym wypadku, pieszy na jezdni, zwierzę na jezdni)
 * Obecność policjanta na miejscu wypadku
+* Obszar zabudowany/niezabudowany
+
+Engine_Capacity_(CC),Propulsion_Code,Age_of_Vehicle,Driver_IMD_Decile,
 
 ***Szczegóły dot. pojazdu i kierowcy***
 * kierownica po lewej stronie
 * typ samochodu (podział na 10 kategorii)
+* pojemność silnika
+* kod napędu (propulsion code)
+* dirver IMD decile (?)
 * pojazdy z naczepami i przegubowe
 * wiek kierowcy
 * kod pocztowy kierowcy
