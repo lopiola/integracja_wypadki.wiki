@@ -36,6 +36,19 @@ Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
 - Klasteryzacja 
 - Inne
 
+## 6. Opcjonalne kierunki analizy
+- Wygenerowanie zbiorczych statystyk na podstawie zgromadznych danych
+- Porównanie ze statystykami dla obszarów, dla których niedostępne są szczegółowe dane
+
+##. Używane technologie
+- python
+    - skrypty filtrujące / parsujące / konwertujące
+    - parser sas7bdat - github.com/openfisca/sas7bdat
+- PostgreSQL
+    - relacyjna baza danych do persystencji
+- Narzędzia do analizy danych:
+    - MS Excel
+    - R
 
 
 
