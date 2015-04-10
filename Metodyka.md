@@ -1,8 +1,8 @@
 # Metodyka
 
-Niniejszy dokument opisuje schemat postępowania w projekcie.
+Niniejszy dokument opisuje schemat postępowania w projekcie, poczynając od zebrania danych aż do ich analizy.
 
-Na poniższym rysunku zaprezentowano obrazowy schemat postępowania poczynając od zebrania danych aż do ich analizy:
+**Schemat postępowania:**
 ![Schemat integracji](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/schemat_integracji.png)
 
 ## 1. Pobranie danych
