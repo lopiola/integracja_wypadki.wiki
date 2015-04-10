@@ -40,7 +40,7 @@ Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
 - Wygenerowanie zbiorczych statystyk na podstawie zgromadznych danych
 - Porównanie ze statystykami dla obszarów, dla których niedostępne są szczegółowe dane
 
-##. Używane technologie
+## 7. Używane technologie
 - python
     - skrypty filtrujące / parsujące / konwertujące
     - parser sas7bdat - github.com/openfisca/sas7bdat
