@@ -1,0 +1,1 @@
+![Projekt bazy danych](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/database.png)
