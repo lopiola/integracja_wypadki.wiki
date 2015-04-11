@@ -369,4 +369,15 @@ _**VEHICLE**_
 - ilość mandatów za prędkość i innych
 - daty pierwszych i ostatnich skazań / zawieszeń
 - określenie stopnia prezkroczenia prędkości
-- stan kierowcy (zaspany, depresja, chory, blackout, leki, narkotyki)
+- stan kierowcy (zaspany, depresja, chory, blackout, leki, narkotyki) - bardzo dużo możliwych wartości
+- ograniczenie prędkości
+- nawierzchnia i jej stan
+- znaki, jakie napotkał pojazd przez wypadkiem
+- sposób poruszania przed wypadkiem
+- krytyczne wydarzenie przed wypadkiem
+- manewr wymijający
+- stabilność pojazdu przed wypadkiem (np. trzyma się drogi, poślizg)
+- pozycja na drodze przed wypadkiem
+- rodzaj wypadku
+
+_**PERSON**_
