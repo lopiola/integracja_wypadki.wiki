@@ -305,8 +305,9 @@ _**ACCIDENT**_
     - czas zgłoszenia
     - czas przyjazdu służb na miejsce 
     - czas dotarcia do szpitala
-    - różne okoliczności typu ukształtowanie terenu
-
+    - **przyczyny wypadku** (np dziurawa droga, ostry zakręt, warunki pogodowe, śliska nawierzchnia)
+    - pijani kierowcy
+    - ofiary śmiertelne
 - oświetlenie
     - dzienne
     - ciemno / ciemno, nie oświetlone
@@ -329,3 +330,43 @@ _**ACCIDENT**_
     - zachmurzenie
     - nie raportowane
     - nieznane
+
+_**VEHICLE**_
+- ilość pasażerów
+- rodzaj pojazdu
+- ucieczka z miejsca wypadku
+- stan w którym pojazd został zarejestrowany
+- posiadacz samochodu
+- marka
+- model
+- typo nadwozia
+- rok produkcji
+- VIN
+- ciągnięte przyczepy
+- jackknifing
+- przedział wagowy
+- konfiguracja pojazdu (ciężarowe)
+- rodzaj naczepy
+- przewóz niebezpiecznych materiałów
+- specjalne przeznaczenie pojazdu
+- prędkość poruszania
+- dachowanie / obrót pojazdu
+- miejsce uderzenia
+- rozmiar uszkodzeń
+- usunięcie pojazdu z miejsca wypadku
+- najbardziej szkodliwe wydarzenie
+- czynniki zw. ze stanem pojazu, które mogły być **przyczyną wypadku**
+- pojawienie się pożaru
+- ilość ofiar
+- czy kierowca pił
+- obecność kierowcy
+- stan, gdzie wydano prawo jazdy
+- kod pocztowy kierowcy
+- wzrost kierowcy
+- waga kierowcy
+- poprzednie wypadki kierowcy (liczba)
+- poprzednie zawieszenia prawa jazdy i skazania
+- ilość mandatów za prędkość i innych
+- daty pierwszych i ostatnich skazań / zawieszeń
+- określenie stopnia prezkroczenia prędkości
+- stan kierowcy (zaspany, depresja, chory, blackout, leki, narkotyki)
