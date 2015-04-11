@@ -247,29 +247,28 @@ Engine_Capacity_(CC),Propulsion_Code,Age_of_Vehicle,Driver_IMD_Decile,
 
 **Ogólne informacje**
 
-Zbiór danych pochodzi z portalu organizacji NHTSA (National Highway Traffic Safety Administration). Jest to jeden z kilku publicznie dostępnych zbiorów, nazywa się FARS (Fatality Analisys Reporting System). 
-[NHTSA-FARS](http://www.nhtsa.gov/FARS)
-Zawiera on dane ze wszystkich wypadków śmiertelnych zanotowanych na terenie Stanów Zjednoczonych. Zbiory publikowane są corocznie, w obecnej chwili dostępne są paczki z lat 1975 - 2013.
+Zbiór danych pochodzi z portalu organizacji NHTSA (National Highway Traffic Safety Administration). Jest to jeden z kilku publicznie dostępnych zbiorów, nazywa się FARS (Fatality Analisys Reporting System). Więcej informacji [TUTAJ](http://www.nhtsa.gov/FARS). Zestaw zawiera dane ze wszystkich wypadków śmiertelnych zanotowanych na terenie Stanów Zjednoczonych. Zbiory publikowane są corocznie, w obecnej chwili dostępne są paczki z lat 1975 - 2013.
 
 **Format danych**
 
 Dane dostępne są w postaci plików bazy danych w jednym z wybranych formatów: **.sas7bdat** lub **.dbf**. Są to standaryzowane formaty i istnieje wiele narzędzi umożliwiających ich konwersję. Każda paczka zawiera następujące pliki:
-- ACCIDENT
-- VEHICLE
-- PERSON
-- PAPERWORK
-- CEVENT
-- VEVENT
-- VSOE
-- DAMAGE
-- DISTRACT
-- DRIMPAIR
-- FACTOR
-- MANEUVER
-- VIOLATN
-- VISION
-- NMCRASH
-- NMIMPAIR
-- NMPRIOR
-- SAFETYEQ
-- VINDECODE
+- ACCIDENT (od 1975) - dane ogólne na temat okoliczności wypadku.
+- VEHICLE (od 1975) - informacje na temat pojazdów biorących udział w wypadku, mogą być skojarzone z rekordem ACCIDENT za pomocą pola ST_CASE.
+- PERSON (od 1975) - informacje na temat osób (zmotoryzowanych i pieszych) biorących udział w wypadku. Mogą być zkojarzone z rekordami ACCIDENT i VEHICLE.
+- PAPERWORK (od 2010) - informacje na temat zaparkowanych pojazdów lub maszyn robót drogowych (biorących udział w wyapdku).
+- CEVENT (od 2010) - lista wydarzeń, które doprowadziły do wypadku.
+- VEVENT (od 2010) - opisuje sekwencje wydarzeń z CEVENT
+- VSOE (od 2010) - uproszczona baza VEVENT 
+- DAMAGE (od 2010) - lista uszkodzeń pojazdów
+- DISTRACT (od 2010) - czynniki odwracające uwgę kierowców
+- DRIMPAIR (od 2010) - dane na temat niepełnosprawności kierowców
+- FACTOR (od 2010) - okoliczności pojazdów, które mogły doprowadzić do wypadku
+- MANEUVER (od 2010) - manewry wykonane przez kierowcę aby uniknąć wypadku
+- VIOLATN (od 2010) - wykroczenia kierowców 
+- VISION (od 2010) - czynniki, które mogły zmniejszać widoczność
+- NMCRASH (od 2010) - nieodpowiednie zachowania osób nieporuszających się pojazdami
+- NMIMPAIR (od 2010) - dane nt. niepełnosprawości osób nieporuszających się pojazdami
+- NMPRIOR (od 2010) - dane nt. czynności wykonywanych przez osoby nieporuszające się pojazdami przed wypadkiem
+- SAFETYEQ (od 2010) - dane nt. wyposażenia BHP u osób nieporuszających się pojazdami przed wypadkiem
+- VINDECODE (od 2013) - Kody VIN pojazdów biorących udział w wypadku
+
