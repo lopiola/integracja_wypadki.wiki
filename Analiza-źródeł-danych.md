@@ -242,3 +242,34 @@ Engine_Capacity_(CC),Propulsion_Code,Age_of_Vehicle,Driver_IMD_Decile,
    * nie założone
    * brak danych
  
+
+### Dane z USA
+
+**Ogólne informacje**
+
+Zbiór danych pochodzi z portalu organizacji NHTSA (National Highway Traffic Safety Administration). Jest to jeden z kilku publicznie dostępnych zbiorów, nazywa się FARS (Fatality Analisys Reporting System). 
+[NHTSA-FARS](http://www.nhtsa.gov/FARS)
+Zawiera on dane ze wszystkich wypadków śmiertelnych zanotowanych na terenie Stanów Zjednoczonych. Zbiory publikowane są corocznie, w obecnej chwili dostępne są paczki z lat 1975 - 2013.
+
+**Format danych**
+
+Dane dostępne są w postaci plików bazy danych w jednym z wybranych formatów: **.sas7bdat** lub **.dbf**. Są to standaryzowane formaty i istnieje wiele narzędzi umożliwiających ich konwersję. Każda paczka zawiera następujące pliki:
+- ACCIDENT
+- VEHICLE
+- PERSON
+- PAPERWORK
+- CEVENT
+- VEVENT
+- VSOE
+- DAMAGE
+- DISTRACT
+- DRIMPAIR
+- FACTOR
+- MANEUVER
+- VIOLATN
+- VISION
+- NMCRASH
+- NMIMPAIR
+- NMPRIOR
+- SAFETYEQ
+- VINDECODE
