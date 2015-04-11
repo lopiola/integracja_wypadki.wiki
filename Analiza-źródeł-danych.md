@@ -272,3 +272,60 @@ Dane dostępne są w postaci plików bazy danych w jednym z wybranych formatów:
 - SAFETYEQ (od 2010) - dane nt. wyposażenia BHP u osób nieporuszających się pojazdami przed wypadkiem
 - VINDECODE (od 2013) - Kody VIN pojazdów biorących udział w wypadku
 
+
+**Atrybuty**
+
+Z racji, że większość plików dostępnych jest dopiero od 2010, nie będą one brane pod uwagę przy integracji danych. Bazy ACCIDENT, VEHICLE i PERSON zawierają bardzo szczegółowe dane, które powinny wystarczyć do analiz pod kątem przyczyn wypadków drogowych.
+
+Poniżej przedstawiono jakie dane o wypadkach są dostępne w rozważanych bazach:
+
+_**ACCIDENT**_
+- liczba osób 
+    - zmotoryzowane
+    - niezmotoryzowane
+- liczba pojazdów 
+    - poruszające się
+    - zaparkowane
+    - pracujące
+- miejsce
+    - stan
+    - miasto
+    - okręg
+    - rodzaj drogi
+    - numer drogi i kamień milowy
+    - wsp. GPS
+    - jurysdykcja drogi
+- data (dzień, miesiąc, rok, godzina, minuta)
+- okoliczności
+    - pierwsze szkodliwe wydarzenie
+    - rodzaj kolizji
+    - umiejscowienie względem skrzyżowania
+    - udział autobusu szkolnego
+    - wypadek przy torach kolejowych
+    - czas zgłoszenia
+    - czas przyjazdu służb na miejsce 
+    - czas dotarcia do szpitala
+    - różne okoliczności typu ukształtowanie terenu
+
+- oświetlenie
+    - dzienne
+    - ciemno / ciemno, nie oświetlone
+    - ciemno ale oświetlone
+    - zmierzch
+    - świt
+    - ciemno - nieznane oświetlenie
+    - inne
+    - nieraportowane
+    - nieznane
+- warunki pogodowe
+    - brak niekorzystnych warunków
+    - deszcz lub mżawka
+    - deszcz ze śniegiem lub grad
+    - śnieg lub zamieć
+    - mgła, dym lub smog
+    - porywisty wiatr
+    - wiatr unoszący piach, ziemię lub pył
+    - inne
+    - zachmurzenie
+    - nie raportowane
+    - nieznane
