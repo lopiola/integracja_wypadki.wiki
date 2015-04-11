@@ -381,3 +381,24 @@ _**VEHICLE**_
 - rodzaj wypadku
 
 _**PERSON**_
+- wiek
+- płeć
+- rodzaj (pieszy, zmotoryzowany, rowerzysta etc)
+- poziom obrażeń
+- zajmowane miejsce w pojeździe
+- użycie pasów / hełmu
+- czy powyższe były używane w odpowiedni sposób
+- czy poduszka się otworzyła
+- czy ciało wyleciało z pojazdu, i którędy
+- czy osoba musiała być wydobyta przy użyciu sprzętu lub siły
+- spożycie alkoholu
+- sposób określenia spożycia
+- czy test na nietrzeźwość był wykonany
+- udział narkotyków
+- czy była transportowana do szpitala
+- śmierć na miejscu lub w drodze do szpitala
+- data śmierci
+- **przyczyny wypadku** (dla osób niebędących kierowcą)
+- czas między wypadkiem a śmiercią
+- rasa (pochodzenie)
+- pozycja przed wypadkiem (niezmotoryzowani)
