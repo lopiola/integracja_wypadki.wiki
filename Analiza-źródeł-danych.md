@@ -163,8 +163,6 @@ Pozostaje do ustalenia jaki procent tych danych stanowią dane o wypadkach śmie
 * Obecność policjanta na miejscu wypadku
 * Obszar zabudowany/niezabudowany
 
-Engine_Capacity_(CC),Propulsion_Code,Age_of_Vehicle,Driver_IMD_Decile,
-
 ***Szczegóły dot. pojazdu i kierowcy***
 * kierownica po lewej stronie
 * typ samochodu (podział na 10 kategorii)
