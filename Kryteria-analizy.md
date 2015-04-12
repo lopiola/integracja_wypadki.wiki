@@ -24,7 +24,6 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - narkotyki
 6. dane o pojazdach 
    - rok produkcji
-   - systemy bezpieczeństwa
    - marka
    - model
    - typ pojazdu (np. ciężarówka)
