@@ -9,6 +9,7 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - pora roku
 2. miejsce
    - umiejscowienie względem skrzyżowania
+   - umiejscowienie względem przejścia dla pieszych
    - współrzędne GPS (np. pod kątem umiejscowienia względem miasta, wizualizacja na mapie)
 3. warunki pogodowe
    - opady (deszcz, śnieg)
@@ -24,6 +25,9 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - stan kierowcy
    - alkohol
    - narkotyki
+   - typ uczestnika (pieszy, pasażer, ...)
+   - użycie pasów bezpieczeństwa
+   - użycie kasku
 6. dane o pojazdach 
    - rok produkcji
    - marka
