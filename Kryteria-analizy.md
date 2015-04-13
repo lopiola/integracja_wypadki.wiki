@@ -19,9 +19,9 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - **wiatr:** Silny wiatr może powodować zwiększenie ryzyka wypadku.
 
 ### 4. warunki środowiskowe
-   - **oświetlenie:**
-   - **stan nawierzchni:**
-   - **rodzaj (klasa) drogi:**
+   - **oświetlenie:** może być kluczowym czynnikiem wpływającym na ilość wypadków, spodziewane jest znalezienie częstych wzorców zawierające niekorzystne oświetlenie i pogodę jako okoliczności wypadków.
+   - **stan nawierzchni:** posłuży do poszukiwania korelacji z danymi na temat poślizgu / braku przyczepności pojazdów oraz do wnioskowania czy stan nawierzchnii może mieć duży wpływ na ilość wypadków
+   - **rodzaj (klasa) drogi:** spodziewany jest wpływ tego czynnika na ilość wypadków oraz przewidywane jest znalezienie korelacji z takimi danymi jak prędkość poruszania i przekroczenie prędkości
 
 ### 5. dane o uczestnikach
    - **wiek kierowcy:** ta informacja może posłużyć do znalezienia zależności pomiędzy wiekiem kierowcy a powagą wypadku, stopniem przekroczenia prędkości, ilością ofiar etc.
