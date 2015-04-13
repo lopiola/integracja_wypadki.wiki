@@ -27,12 +27,12 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - narkotyki - informacje te pojawiają się rzadziej niż związane z alkoholem, ale mogą pozwolić na podobne wnioskowanie
    - typ uczestnika (pieszy, pasażer, ...) - pozwoli uzyskać statyski, między innymi jak często w wypadkach biorą udział osoby niezmotoryzowane, ile wśród nich jest ofiar, które siedzenia w samochodzie są najmniej bezpieczne
    - użycie pasów bezpieczeństwa - czy i jak wpływa na stopień obrażeń
-   - otwarcie poduszek powietrznych - j. w.
-   - użycie kasku - j. w.
+   - otwarcie poduszek powietrznych - czy i jak wpływa na stopień obrażeń
+   - użycie kasku - czy i jak wpływa na stopień obrażeń
 6. dane o pojazdach 
    - rok produkcji - może pozwolić na szukanie wpływu na ilość i powagę wypadków, ilość ofiar
    - marka - do celów stastycznych, możliwe jest że posiadacze niektórych marek (Samochody sportowe) powodują więcej wypadków
    - model - do celów stastycznych, możliwe jest że posiadacze niektórych marek (Samochody sportowe) powodują więcej wypadków
    - typ pojazdu (np. ciężarówka) - podobnie jak wyżej, może posłużyć do znalezienia prawidłowości jakie rodzaje samochodów częściej biorą udział w wypadkach
    - prędkość poruszania się - istotna informacja w kontekście korelacji z powagą wypadku, ilością ofiar
-   - przekroczenie prędkości - j. w.
+   - przekroczenie prędkości - istotna informacja w kontekście korelacji z powagą wypadku, ilością ofiar
