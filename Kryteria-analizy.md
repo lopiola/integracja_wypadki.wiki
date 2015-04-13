@@ -11,12 +11,12 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
 ### 2. miejsce
    - **umiejscowienie względem skrzyżowania:** Należy zbadać, czy wypadki częściej występują na skrzyżowaniach czy poza nimi oraz w ramach wypadków na skrzyżowaniach jaka zależność występuje od rodzaju skrzyżowania i konkretnego miejsca na skrzyżowaniu. Skłaniamy się do opinii, że więcej wypadków będzie się zdarzało na skrzyżowaniach z powodu podwyższonego ryzyka błędu i przecinania się dróg pojazdów. 
    - **umiejscowienie względem przejścia dla pieszych:** Należy rozważyć jak częste są wypadki w okolicach przejścia dla pieszych. Podejrzewamy, iż obecność przejścia dla pieszych zwiększa wyzyko wypadku a w szególności wypadku śmiertelnego z powodu dodatkowego czynnika jakim są piesi, różnicy w prędkości oraz braku zabezpieczeń.
-   - **współrzędne GPS:** (np. pod kątem umiejscowienia względem miasta, wizualizacja na mapie)
+   - **współrzędne GPS:** Współrzędne mogą zostać wykorzystane do wizualizacji danych na mapie i przykładowo wnioskowaniu o większej liczbie wypadków w okolicach miast.
 
 ### 3. warunki pogodowe
-   - **opady (deszcz, śnieg):**
-   - **mgła:**
-   - **wiatr:**
+   - **opady (deszcz, śnieg):** Obecność opadów niewątpliwie wpływa na pogorszenie widoczności a także warunków na drodze co może się przyczyniać do częstszego występowania wypadków. Z drugiej strony, kierowcy przejawiają tendencję do wytężonej uwagi i ostrożniejszej jazdy w takich warunkach.
+   - **mgła:** Mgła jest czynnikiem zdecydowanie pogarszającym widoczność i sugerującym zwiększenie ryzyka wypadku.
+   - **wiatr:** Silny wiatr może powodować zwiększenie ryzyka wypadku.
 
 ### 4. warunki środowiskowe
    - **oświetlenie:**
