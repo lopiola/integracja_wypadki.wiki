@@ -31,10 +31,11 @@ Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
 ## 5. Analiza danych
 - Analiza statystyczna
     - korelacje
-    -procentowy udział atrybutów
+    - procentowy udział atrybutów
 - Wizualizacja danych
-- Klasteryzacja 
-- Inne
+    - naniesienie na mapę
+- Klasteryzacja
+- Wyszukiwanie wzorców częstych
 
 ## 6. Opcjonalne kierunki analizy
 - Wygenerowanie zbiorczych statystyk na podstawie zgromadznych danych
