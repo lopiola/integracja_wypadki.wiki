@@ -9,13 +9,15 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - pora roku
 2. miejsce
    - umiejscowienie względem skrzyżowania
-   - rodzaj (klasa) drogi
+   - współrzędne GPS (np. pod kątem umiejscowienia względem miasta, wizualizacja na mapie)
 3. warunki pogodowe
    - opady (deszcz, śnieg)
    - mgła
+   - wiatr
 4. warunki środowiskowe
    - oświetlenie
    - stan nawierzchni
+   - rodzaj (klasa) drogi
 5. dane o uczestnikach
    - wiek kierowcy
    - poprzednie wypadki kierowcy
