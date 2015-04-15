@@ -30,13 +30,18 @@ Filtrowanie danych będzie przebiegać na trzech płaszczyznach:
 - czas (wybrane roczniki) w celach zapewnienia pełności danych: chcemy odrzucić dane z lat, dla których mamy ich zbyt mało - zakres atrybutów był zbyt wąski lub większość informacji jest niedostępna. Może być to szczególnie widoczne w danych starszych.
 
 ## 3. Uwspólnienie formatu i semantyki danych
-Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
+
+W celu analizy danych zróżnych źródeł konieczne jest ustalenie wspólnego formatu danych. obejmuje on zarówno kwestie wspólnego formatu (np. wspólny format daty), ale również uwspólnienie semantyki - przykładem może byc opis warunków pogodowych: różne bazy przedstawiają te dane w różny sposób, różną gamą możliwych wartości atrybutu, konieczne jest ustalenie wspólnej listy wartości atrybutów, na którą następnie będzie można zmapować atrybuty z poszczególnych źródeł.
+
+Ważnym zadaniem tego etapu jest selekcja atrybutów, które będą dla nas istotne w przeprowadzanych analizach, w szczególności selekcja atrybutów pozwalających wnioskować o przyczynach wypadków - kryteria analizy. Kryteria te możemy podzielić na następujące ogólne kategorie:
 - data
 - miejsce
 - warunki pogodowe
 - warunki środowiskowe
 - dane o uczestnikach (np. młodzi / pijani kierowcy)
 - dane o pojazdach (np. rocznik, systemy bezp.)
+
+Dokładny opis szczegółowych kryteriów analizy można znaleźć w dokumencie [Kryteria analizy](Kryteria-analizy)
 
 ## 4. Integracja
 - (W miarę potrzeby i możliwości) uzupełnienie danych ze źródeł zewnętrznych
