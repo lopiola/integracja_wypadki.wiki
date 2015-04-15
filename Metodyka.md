@@ -1,19 +1,33 @@
 # Metodyka
 
+## Cel dokumentu
+
 Niniejszy dokument opisuje schemat postępowania w projekcie, poczynając od zebrania danych aż do ich analizy.
 
 
-**Schemat postępowania:**
+## Schemat postępowania:
+
+Poniższy schemat przedstawia zarys postępowania w projekcie, wstępnie określa jego fazy, które są dokładniej scharakteryzowane w dalszej części dokumentu.
 
 ![Schemat postępowania](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/schemat_integracji.png)
 
 ## 1. Pobranie danych
-- Uzyskanie dostępu i pobranie danych z ustalonych źródeł (POBR, STATS19, FARS)
+
+W wyniku przeprowadzonej analizy źródeł danych, której rezultaty zostały przedstawione w dokumencie [Analiza żródeł danych](Analiza-źródeł-danych), wytypowane zostały źródła danych, które zostaną wykorzystane w projekcie. Pierwszą fazą realizacji projektu jest uzyskanie dostępu do danych, oraz pobranie ich ze źródeł. Wybrane dane pochodzą z trzech krajów.
+- Polska - dane Polskiego Obserwatorium Ruchu Drogowego
+- Wielka Brytania - dane z witryny gov.pl
+- Stany Zjednoczone - dane z systemu FARS - Fatality Analysis Reporting System
+
+W przypadku niektórych źródeł dane są dostępne do pobrania bezpośrednio ze strony lub serwera ftp, bez ograniczeń dostępu, jednak w przypadku danych z POBR konieczne jest uzyskanie dodatkowej autoryzacji w celu skorzystania z pełnych danych, więc dla tego źródła danych konieczny jest właśnie ten dodatkowy krok.
 
 ## 2. Filtrowanie danych
-- Zawężenie dziedziny do danych na temat wypadków śmiertelnych
-- Wybór zestawów danych z roczników, które są dostępne we wszystkich zbiorach
-- Odrzucenie danych ze starych roczników jeśli ich zakres atrybutów jest zbyt wąski
+
+Dane ze źródeł muszą następnie zostać odfiltrowane. Jest to umotywowane zarówno dużą ilością danych jak i procesem preintegracji danych. Dodatkowym ograniczeniem są podjęte przez nas decyzje projektowe zawężające celowo zakres danych
+
+Filtrowanie danych będzie przebiegać na trzech płaszczyznach:
+- stopień powagi wypadku: podjętą przez nas decyzją projektową chcemy się ograniczyć do wypadków śmiertelnych, będziemy więc gromadzić jedynie dane o takich wypadkach, odrzucając wypadki lekkie i poważne, ale bez skutków śmiertelnych
+- czas (wybrane roczniki) w celach interacyjnych: chcemy ograniczyć się do roczników, z których dane są dostępnych we wszystkich źródłach w celu lepszych możliwości porównania
+- czas (wybrane roczniki) w celach zapewnienia pełności danych: chcemy odrzucić dane z lat, dla których mamy ich zbyt mało - zakres atrybutów był zbyt wąski lub większość informacji jest niedostępna. Może być to szczególnie widoczne w danych starszych.
 
 ## 3. Uwspólnienie formatu i semantyki danych
 Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
@@ -51,5 +65,8 @@ Wybór atrybutów pozwalających wnioskować o przyczynach wypadków:
     - MS Excel
     - R
 
-
-
+## 8. Referencje
+1. POBR - <http://www.obserwatoriumbrd.pl/>  
+2. FARS - <http://www.nhtsa.gov/FARS>  
+<ftp://ftp.nhtsa.dot.gov/FARS/>  
+3. Dane z Wielkiej Brytanii - <http://data.gov.uk/dataset/road-accidents-safety-data>
