@@ -44,8 +44,11 @@ Ważnym zadaniem tego etapu jest selekcja atrybutów, które będą dla nas isto
 Dokładny opis szczegółowych kryteriów analizy można znaleźć w dokumencie [Kryteria analizy](Kryteria-analizy)
 
 ## 4. Integracja
-- (W miarę potrzeby i możliwości) uzupełnienie danych ze źródeł zewnętrznych
-- Zapis do bazy danych
+Integracja danych polegać będzie na sprowadzeniu danych do określonego wcześniej wspólnego formatu. W tym celu konieczne będzie sparsowanie danych przy pomocy skryptów w pythonie a następnie przetłumaczenie i zmianę formatu na wspólny. 
+
+W miarę potrzeby i możliwości będziemy również na tym etapie uzupełniać dane z dodatkowych źródeł - np. w razie braku danych o pogodzie dla dużej ilości wypadków, można z innych źródeł pobrać informacje o pogodzie w danym miejscu i czasie.
+
+Tak przetłumaczone i uzupełnione dane zostaną zapisane do relacyjnej bazy danych PostgreSQL, zgodnie z opracowanym schematem bazy danych, który jest dokładnie opisany w dokumencie [Projekt bazy danych](Projekt-bazy-danych)
 
 ## 5. Analiza danych
 - Analiza statystyczna
@@ -61,17 +64,21 @@ Dokładny opis szczegółowych kryteriów analizy można znaleźć w dokumencie 
 - Porównanie ze statystykami dla obszarów, dla których niedostępne są szczegółowe dane
 
 ## 7. Używane technologie
-- python
+- python - <https://www.python.org/>
     - skrypty filtrujące / parsujące / konwertujące
-    - parser sas7bdat - github.com/openfisca/sas7bdat
-- PostgreSQL
-    - relacyjna baza danych do persystencji
+    - parser sas7bdat - <github.com/openfisca/sas7bdat>
+- PostgreSQL -  <http://www.postgresql.org/>
+    - relacyjna baza danych do persystencji 
 - Narzędzia do analizy danych:
     - MS Excel
-    - R
+    - R - <http://www.r-project.org/>
+    - Weka - <http://www.cs.waikato.ac.nz/ml/weka/>
+- Narzędzia do wizualizacji danych
+    - Polymaps - <http://polymaps.org/>
+    - Google Charts - <https://developers.google.com/chart/>
+    - OpenLayers - <http://openlayers.org>
 
 ## 8. Referencje
 1. POBR - <http://www.obserwatoriumbrd.pl/>  
-2. FARS - <http://www.nhtsa.gov/FARS>  
-<ftp://ftp.nhtsa.dot.gov/FARS/>  
+2. FARS - <http://www.nhtsa.gov/FARS>, <ftp://ftp.nhtsa.dot.gov/FARS/>  
 3. Dane z Wielkiej Brytanii - <http://data.gov.uk/dataset/road-accidents-safety-data>
