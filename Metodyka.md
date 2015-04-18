@@ -51,19 +51,19 @@ W miarę potrzeby i możliwości będziemy również na tym etapie uzupełniać 
 Tak przetłumaczone i uzupełnione dane zostaną zapisane do relacyjnej bazy danych PostgreSQL, zgodnie z opracowanym schematem bazy danych, który jest dokładnie opisany w dokumencie [Projekt bazy danych](Projekt-bazy-danych)
 
 ## 5. Analiza danych
-- Analiza statystyczna
-    - korelacje
-    - procentowy udział atrybutów
-- Wizualizacja danych
-    - naniesienie na mapę
-- Klasteryzacja
-- Wyszukiwanie wzorców częstych
+
+Kolejnym, kluczowym krokiem procesu jest analiza danych. Dane zgromadzone w bazie będziemy analizować na kilka sposobów. 
+
+Pierwszym z nich jest analiza statystyczna. Przy pomocy narzędzi do wizualizacji oraz narzędzi analizy statystycznej języka R czy platformy Weka będziemy analizować statystyczne własności danych takie jak korelacje czy procentowe udziały atrybutów. Głównymi atrybutami branymi pod uwagę w tej analizie będą atrybuty wskazane w dokumencie [Kryteria analizy](Kryteria-analizy). W ramach analizy wizualnej będziemy rozważać wykresy generowane z danych a także nanosić dane na mapy w celu dokonania przestrzennej analizy danych. 
+
+Z bardziej zaawansowanych metod, chcemy spróbować poddać dane klasteryzacji w celu wskazania podobnych wypadków i podjęcia próby wskazania dla nich wspólnych cech. Dodatkową formą analizy danych będzie wyszukiwanie wzorców częstych - pozwoli ono wskazać często współwystępujące okoliczności wypadków i wysnuć wnioski co do ich wpływu na występowanie wypadków.
 
 ## 6. Opcjonalne kierunki analizy
-- Wygenerowanie zbiorczych statystyk na podstawie zgromadznych danych
-- Porównanie ze statystykami dla obszarów, dla których niedostępne są szczegółowe dane
+
+Jeżeli po wykonaniu wymienionych już analiz zostanie nam nieco czasu, możemy podjąć się zrealizowania w projekcie opcjonalnych kierunków analizy. Będą one polegać na stworzeniu zbiorczych statystyk z danych przechowywanych w bazie i porównanie ich ze zbiorczymi danymi z regionów, dla których nie mamy dostępu do szczegółowych danych z wypadków. Chodzi tu szczególnie o dane z Polski, dla których nie mamy pewności, że uda nam się otrzymać do nich dostęp.
 
 ## 7. Używane technologie
+W projekcie będą wykorzystywane następujące narzędzia i technologie:
 - python - <https://www.python.org/>
     - skrypty filtrujące / parsujące / konwertujące
     - parser sas7bdat - <github.com/openfisca/sas7bdat>
