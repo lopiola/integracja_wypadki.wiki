@@ -22,7 +22,7 @@ W przypadku niektórych źródeł dane są dostępne do pobrania bezpośrednio z
 
 ## 2. Filtrowanie danych
 
-Dane ze źródeł muszą następnie zostać odfiltrowane. Jest to umotywowane zarówno dużą ilością danych jak i procesem preintegracji danych. Dodatkowym ograniczeniem są podjęte przez nas decyzje projektowe zawężające celowo zakres danych
+Dane ze źródeł muszą następnie zostać odfiltrowane. Jest to umotywowane zarówno dużą ilością danych jak i procesem preintegracji danych. Dodatkowym ograniczeniem są podjęte przez nas decyzje projektowe zawężające celowo zakres danych.
 
 Filtrowanie danych będzie przebiegać na trzech płaszczyznach:
 - stopień powagi wypadku: podjętą przez nas decyzją projektową chcemy się ograniczyć do wypadków śmiertelnych, będziemy więc gromadzić jedynie dane o takich wypadkach, odrzucając wypadki lekkie i poważne, ale bez skutków śmiertelnych
@@ -41,14 +41,14 @@ Ważnym zadaniem tego etapu jest selekcja atrybutów, które będą dla nas isto
 - dane o uczestnikach (np. młodzi / pijani kierowcy)
 - dane o pojazdach (np. rocznik, systemy bezp.)
 
-Dokładny opis szczegółowych kryteriów analizy można znaleźć w dokumencie [Kryteria analizy](Kryteria-analizy)
+Dokładny opis szczegółowych kryteriów analizy można znaleźć w dokumencie [Kryteria analizy](Kryteria-analizy).
 
 ## 4. Integracja
 Integracja danych polegać będzie na sprowadzeniu danych do określonego wcześniej wspólnego formatu. W tym celu konieczne będzie sparsowanie danych przy pomocy skryptów w pythonie a następnie przetłumaczenie i zmianę formatu na wspólny. 
 
 W miarę potrzeby i możliwości będziemy również na tym etapie uzupełniać dane z dodatkowych źródeł - np. w razie braku danych o pogodzie dla dużej ilości wypadków, można z innych źródeł pobrać informacje o pogodzie w danym miejscu i czasie.
 
-Tak przetłumaczone i uzupełnione dane zostaną zapisane do relacyjnej bazy danych PostgreSQL, zgodnie z opracowanym schematem bazy danych, który jest dokładnie opisany w dokumencie [Projekt bazy danych](Projekt-bazy-danych)
+Tak przetłumaczone i uzupełnione dane zostaną zapisane do relacyjnej bazy danych PostgreSQL, zgodnie z opracowanym schematem bazy danych, który jest dokładnie opisany w dokumencie [Projekt bazy danych](Projekt-bazy-danych).
 
 ## 5. Analiza danych
 
