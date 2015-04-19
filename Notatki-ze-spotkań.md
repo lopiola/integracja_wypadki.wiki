@@ -1,7 +1,6 @@
 # 13.04.2015
 - URLe do narzędzi i do zbiorów danych (na stronie Metodyka)
 - Wymienić wszystkie narzędzia do analizy i wizualizacji
-- Activity diagram UML do postępowania
 - Bardziej szczegółowo opisać metodykę
 
 # 30.03.2015
