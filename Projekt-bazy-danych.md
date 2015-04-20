@@ -11,20 +11,44 @@ Niniejszy dokument przedstawia schemat bazy danych wykorzystywanej w projekcie. 
 Tabela zawierająca dane i okoliczności dotyczące wypadku
 
 **Opis pól:**  
-* id - klucz główny tabeli
-* timestamp - czas
-* day_of_week - dzień tygodnia
-* latitude - szerokość geograficzna
-* longtitude - długość geograficzna
-* persons_count - liczba uczestników w wypadku
-* fatalities_count - liczba ofiar śmiertelnych wypadku
-* vehicles_count - liczba pojazdów biorących udział w wypadku
-* road_class - rodzaj drogi
-* speed_limit 
-* relation_to_junction 
-* surface_cond - stan nawierzchni
-* weather - warunki pogodowe
+* id - INT, klucz główny tabeli
+* timestamp - INT, czas
+* day_of_week - INT, dzień tygodnia
+* latitude - DECIMAL, szerokość geograficzna
+* longtitude - DECIMAL, długość geograficzna
+* relation_to_junction - TODO 
+* persons_count - INT, liczba uczestników w wypadku
+* fatalities_count - INT, liczba ofiar śmiertelnych wypadku
+* vehicles_count - INT, liczba pojazdów biorących udział w wypadku
+* road_class - STRING, rodzaj drogi
+    * MOTORWAY - amerykańskie Highway
+    * PRINCIPAL - brytyjska klasa A, amerykańskie Principal Arterial
+    * MAJOR - brytyjska B
+    * MINOR - brytysjka C
+    * UNCLASSIFIED
+    * UNKNOWN
+* speed_limit - INT, wartość ograniczenia prędkości na drodze [km/h] 
+* surface_cond - STRING, stan nawierzchni TODO
+* precipitation - STRING, opady TODO
+* wind - STRING, wiatr
+    * YES - dangerous wind conditions
+    * NO
+    * UNKNOWN
+* fog - mgła
+    * YES - fog, smoke or smog
+    * NO
+    * UNKNOWN
 * lighting - warunki oświetlenia
+    * DAYLIGHT 
+    * DARK_LIGHTED
+    * DARK
+    * UNKNOWN
+* traffic_control
+    * TRAFFIC_SIGNAL
+    * SIGNAL_MALF - nie działające światła
+    * STOP_SIGN
+    * YIELD_OR_NONE
+    * UNKNOWN
 * other_conditions
 
 
