@@ -96,7 +96,7 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * RIGHT_SIDE
     * NON_COLLISION
     * UNKNOWN
-* maneuver - STRING, manewr wykonywany przez kierowcę w momencie wypadku TODO
+* maneuver - STRING, manewr wykonywany przez kierowcę w momencie wypadku (pre-event movement) TODO
 * prior_location - STRING, TODO
 * driver_drinking - STRING, obecność alkoholu we krwi kierowcy
     * YES
@@ -123,22 +123,26 @@ Tabela zawierająca dane na temat uczestników wypadku. Powiązana relacją n:1 
     * FEMALE
     * UNKNOWN
 * age - INT, wiek
-* type 
+* type - STRING
+    * DRIVER
+    * PASSENGER
+    * PEDESTRIAN
+    * UNKNOWN
 * injury_level - STRING, powaga obrażeń
     * FATAL
     * SERIOUS
     * SLIGHT
     * NONE
     * UNKNOWN
-* prior_location
-* safety_eq
+* seatbelt - STRING, użycie pasów bezpieczeństwa
+    * NOT_APPLICABLE
+    * WORN_CONFIRMED
+    * WORN_NOT_CONFIRMED
+    * NOT_WORN
+    * UNKNOWN
 * seated_pos - STRING, miejsce siedzenia w pojeździe
     * DRIVER
     * PASSENGER
     * BACK
     * NONE
     * UNKNOWN
-
-
-
-
