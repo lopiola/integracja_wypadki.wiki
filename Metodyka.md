@@ -66,7 +66,7 @@ Jeżeli po wykonaniu wymienionych już analiz zostanie nam nieco czasu, możemy 
 W projekcie będą wykorzystywane następujące narzędzia i technologie:
 - python - <https://www.python.org/>
     - skrypty filtrujące / parsujące / konwertujące
-    - parser sas7bdat - <github.com/openfisca/sas7bdat>
+    - parser sas7bdat - <http://github.com/openfisca/sas7bdat>
 - PostgreSQL -  <http://www.postgresql.org/>
     - relacyjna baza danych do persystencji 
 - Narzędzia do analizy danych:
