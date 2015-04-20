@@ -115,17 +115,29 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
 Tabela zawierająca dane na temat uczestników wypadku. Powiązana relacją n:1 z tabelą _Accident_ poprzez klucz obcy _acc_id_ - w jednym wypadku może być wiele ofiar. Powiązana relacją n:1..0 z tabelą _Vehicle_ poprzez klucz obcy _veh_id_ - w jednym pojeździe może się znajdować wielu uczestników, uczestnik może się znajdować w jednym pojeździe, lub być pieszym i nie znajdować się w żadnym pojeździe.
 
 **Opis pól:**
-* acc_idd - klucz obcy z tabeli _Accident_ realizujący relację 1:n, wypadek w jakim brał udział dany uczestnik
-* veh_id - klucz obcy z tabeli _Vehicle_ realizujący relację 0..1:n, wypadek w jakim brał udział dany uczestnik. Może zawierać wartość NULL.
-* id - klucz główny tabeli 
-* sex - płeć
-* age - wiek
+* acc_idd - INT, klucz obcy z tabeli _Accident_ realizujący relację 1:n, wypadek w jakim brał udział dany uczestnik
+* veh_id - INT, klucz obcy z tabeli _Vehicle_ realizujący relację 0..1:n, wypadek w jakim brał udział dany uczestnik. Może zawierać wartość NULL.
+* id - INT, klucz główny tabeli 
+* sex - STRING, płeć
+    * MALE
+    * FEMALE
+    * UNKNOWN
+* age - INT, wiek
 * type 
-* injury_level - powaga obrażeń
+* injury_level - STRING, powaga obrażeń
+    * FATAL
+    * SERIOUS
+    * SLIGHT
+    * NONE
+    * UNKNOWN
 * prior_location
 * safety_eq
-* seated_pos
-
+* seated_pos - STRING, miejsce siedzenia w pojeździe
+    * DRIVER
+    * PASSENGER
+    * BACK
+    * NONE
+    * UNKNOWN
 
 
 
