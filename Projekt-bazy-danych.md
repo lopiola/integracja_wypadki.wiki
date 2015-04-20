@@ -109,6 +109,8 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * GAS
     * OTHER    
     * UNKNOWN
+* make - STRING, marka
+* model - STRING, model
 
 ### Person 
 
