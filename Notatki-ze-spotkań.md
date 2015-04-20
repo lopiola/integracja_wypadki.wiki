@@ -1,3 +1,9 @@
+# 20.04.2015
+- diagram gantta
+- pierwsza wersja bazy z możliwością prostych kwerend
+- zaproponować bardziej złożone kryteria analizy
+- postawić hipotezy na temat przyczyn wypadków i spróbować zweryfikować
+
 # 13.04.2015
 - URLe do narzędzi i do zbiorów danych (na stronie Metodyka)
 - Wymienić wszystkie narzędzia do analizy i wizualizacji
