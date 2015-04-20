@@ -29,7 +29,14 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * UNKNOWN
 * speed_limit - INT, wartość ograniczenia prędkości na drodze [km/h] 
 * surface_cond - STRING, stan nawierzchni TODO
-* precipitation - STRING, opady TODO
+* snow - STRING, śnieg
+    * YES - dangerous wind conditions
+    * NO
+    * UNKNOWN
+* rain - STRING, deszcz
+    * YES - dangerous wind conditions
+    * NO
+    * UNKNOWN
 * wind - STRING, wiatr
     * YES - dangerous wind conditions
     * NO
@@ -57,22 +64,51 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
 Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich kierowców. Jest powiązana relacją n:1 z tabelą _Accident_ poprzez klucz obcy _acc_id_ - w jednym wypadku może brać udział wiele pojazdów   
 
 **Opis pól:**
-* acc_id - klucz obcy z tabeli _Accident_ realizujący relację 1:n, wypadek w jakim brał udział dany pojazd
-* id - klucz główny tabeli
-* type - typ pojazdu
-* driver_sex - płeć kierowcy
-* passenger_count - liczba pasażerów
-* hit_and_run - czy kierujący pojazdem uciekł z miejsca wypadku
-* skidded - okoliczności dotyczące poślizgu
-* rollover_or_jackknifing - okoliczności dotyczące dachowania i jackknifingu
-* first_impact_area - pierwsze miejsce uderzenia pojazdu
-* maneuver - manewr wykonywany przez kierowcę w momencie wypadku
-* prior_location
-* alcohol_test - okoliczności wykonania testu na obecność alkoholu
-
-moar:
-driver _age
-
+* acc_id - INT, klucz obcy z tabeli _Accident_ realizujący relację 1:n, wypadek w jakim brał udział dany pojazd
+* id - INT, klucz główny tabeli
+* type - STRING, typ pojazdu TODO
+* driver_sex - STRING, płeć kierowcy
+    * MALE
+    * FEMALE
+    * UNKNOWN
+* driver_age - INT, wiek kierowcy
+* passenger_count - INT, liczba pasażerów
+* hit_and_run - STRING, czy kierujący pojazdem uciekł z miejsca wypadku
+    * YES
+    * NO
+    * UNKNOWN
+* skidded - STRING, okoliczności dotyczące poślizgu
+    * YES
+    * NO
+    * UNKNOWN
+* rollover - STRING, okoliczności dotyczące dachowania
+    * YES
+    * NO
+    * UNKNOWN
+* jackknifing - STRING, okoliczności dotyczące jackknifingu
+    * YES
+    * NO
+    * UNKNOWN
+* first_impact_area - STRING, pierwsze miejsce uderzenia pojazdu
+    * FRONT
+    * BACK
+    * LEFT_SIDE
+    * RIGHT_SIDE
+    * NON_COLLISION
+    * UNKNOWN
+* maneuver - STRING, manewr wykonywany przez kierowcę w momencie wypadku TODO
+* prior_location - STRING, TODO
+* driver_drinking - STRING, obecność alkoholu we krwi kierowcy
+    * YES
+    * NO
+    * UNKNOWN
+* fuel_type - STRING, rodzaj paliwa
+    * DIESEL
+    * PETROL
+    * HYBRID
+    * GAS
+    * OTHER    
+    * UNKNOWN
 
 ### Person 
 
