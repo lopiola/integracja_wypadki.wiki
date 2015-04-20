@@ -13,7 +13,7 @@
 **Zadanie:** **Opracowanie wspólnego formatu danych i schematu bazy**  
 **Czas realizacji:** 06.04 - 20.04  
 **Opis:** Stworzenie zgodnie z dokonaną wcześniej selekcją atrybutów wspólnego formatu danych. Obejmuje zarówno ujednolicenie formatu danych (np. data, sposób oznaczenia miejsca wypadku) jak i semantyki (np. obranie wspólnych określeń na warunki atmosferyczne panujące w momencie wypadku).  
-**Produkty:** W związku z tym zadaniem powstaną następujące artefakty: dokument "Wspólny format danych" zawierający opis formatu i semantyki danych oraz schemat bazy danych.
+**Produkty:** W związku z tym zadaniem powstaną następujące artefakty: dokument "Projekt bazy danych" zawierający opis formatu i semantyki danych oraz schemat bazy danych.
 
 **Zadanie:** **Integracja danych i zapis do bazy**  
 **Czas realizacji:** 13.04 - 04.05  
