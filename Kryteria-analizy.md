@@ -41,3 +41,18 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
    - **typ pojazdu (np. ciężarówka):** podobnie jak wyżej, może posłużyć do znalezienia prawidłowości jakie rodzaje samochodów częściej biorą udział w wypadkach
    - **prędkość poruszania się:** istotna informacja w kontekście korelacji z powagą wypadku, ilością ofiar
    - **przekroczenie prędkości:** istotna informacja w kontekście korelacji z powagą wypadku, ilością ofiar
+
+## Hipotezy do weryfikacji
+
+W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutów na występowanie wypadków, ale także zweryfikować bardziej zaawansowane hipotezy dotyczące wpływu złożonych czynników na bezpieczeństwo na drodze.
+
+- ...
+
+
+## Zaawansowane formy analizy
+
+W ramach projektu, chcemy zastosować także ekstrakcji wiedzy z danych, bez stawiania wcześniejszych hipotez. Cel ten możemy osiągnąć na dwa sposoby.
+
+Pierwszą możliwością jest przeprowadzenie klasteryzacji danych o wypadkach. Otrzymując wyniki takiej klasteryzacji, możemy przeanalizować podobieństwa pomiędzy wypadkami znajdującymi się w jednym klastrze i próbować wyciągnąć cechy reprezentatywne takich wypadków i dołączyć do analizy liczność klastrów. Można także taką analizę przeprowadzić dla reprezentantów klastrów. Istnieje ryzyko, że taka analiza może okazać się zbyt skomplikowana i dać jedynie ograniczoną liczbę istotnych wniosków.
+
+Drugim sposobem jest przeprowadzenie na danych procesu ekstrakcji wzorców częstych. Pozwoli to na wyłonienie wartości atrybutów często występujących wspólnie w czasie wypadków. Może byś to źródłem niezwykle ciekawych wniosków. Należy wziąć pod uwagę, ze taka analiza jest bardzo intensywna obliczeniowo i może być trudna do przeprowadzenia na całości danych, należy wtedy rozważyć możliwość przeprowadzenia kilku analiz na podzbiorze danych i połączenie pośrednich wyników analiz w wynik całościowy.
