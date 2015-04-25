@@ -9,6 +9,6 @@
 5. Metodyka
    * [wersja 0.2](Metodyka) - 11.04.2015
 6. Kryteria analizy
-   * [wersja 0.13](Kryteria-analizy) - 12.04.2015
+   * [wersja 1.0](Kryteria-analizy) - 12.04.2015
 7. Projekt bazy danych
    * [wersja 0.2](Projekt-bazy-danych) - 12.04.2015
