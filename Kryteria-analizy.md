@@ -46,8 +46,36 @@ Niniejszy dokument ma za zadanie sprecyzowanie kreteriów analizy przyczyn wypad
 
 W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutów na występowanie wypadków, ale także zweryfikować bardziej zaawansowane hipotezy dotyczące wpływu złożonych czynników na bezpieczeństwo na drodze.
 
-- ...
+### Ograniczenie widoczności
 
+Czynniki ograniczające widoczność powinny mieć duży wpływ na wzrost liczby wypadków. W szczególności groźne są kombinacje takich czynników, przykładowo, niezwykle groźnymi warunkami na drodze są połączenie noc i mgła, czy noc i mgła i deszcz. Można w tę analizę włączyć jeszcze stan oświetlenia - brak oświetlenia na drodze może dodatkowo pogarszać warunki.
+
+Dodatkowo można rozważyć czy warunki ograniczenia widoczności nie powodują większej liczby wypadków z udziałem pieszych. Piesi są najmniej uprzywilejowanymi uczestnikami ruchu i są też w trudnych warunkach najmniej widoczni, szczególnie w wypadku braku odblasków.
+
+### Niesprzyjające warunki atmosferyczne
+
+Deszcz lub śnieg albo ich połączenie są groźnymi warunkami do jazdy. Dodatkowo silny wiatr może sprawić, iż kierowca ma ograniczoną kontrolę nad samochodem. Należy jednak sprawdzić, czy fakt, że w trudnych warunkach kierowcy jeżdżą zdecydowanie ostrożniej i nie decydują się na brawurowe zachowania tak często jak w dobrych warunkach nie sprawia, że wypadków tych nie jest tak dużo więcej jak można by się spodziewać.
+
+### Złe warunki a przekraczanie prędkości
+
+Interesującą analizą może być sprawdzenie jak często wypadki są powodowane w niesprzyjających warunkach (atmosferycznych i oświetleniowych) dodatkowo z przekroczeniem prędkości przez kierowcę. Należy to porównać z wypadkami w warunkach sprzyjających.
+
+### Rozkład atrybutów w różnych przedziałach czasowych
+
+Ciekawą analizą do wykonania wydaje się rozkład czasowy wartości niektórych atrybutów. Rozważane przedziały czasowe mogą być różne:
+* pora dnia
+* dzień tygodnia
+* pora roku
+* rozkład dzienny w ciągu roku
+
+Porównanie można przeprowadzać między innymi pod następującymi względami:
+* procent wypadków z przekroczeniem prędkości
+* procent wypadków, gdzie kierowca miał alkohol we krwi
+* średnia liczba poszkodowanych w wypadku
+* procent wypadków z udziałem pieszych
+* liczba wypadków
+
+Analiza taka może przynieść kilka bardzo ciekawych wniosków. Przykładowo badanie rozkładu dziennego w ciągu roku może pozwolić wskazać święta w trakcie których zwiększa się ilość wypadków bądź wypadków pod wpływem alkoholu. Przewidujemy, że więcej nieostrożnych i brawurowych kierowców (alkohol i przekraczanie prędkości) może być wieczorami czy w weekendy. Ciekawe może być też porównanie liczby wypadków pomiędzy porami roku, gorsze warunki zimowe powinny sprawić, ale być może jest to zrównoważone przez wzmożoną ostrożność i ograniczenie wyjeżdżania autem do minimum. Kryzysowe mogą się okazać np.okresy przejściowe między jesienią a zimą.
 
 ## Zaawansowane formy analizy
 
