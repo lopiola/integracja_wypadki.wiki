@@ -1,29 +1,40 @@
 ### Zadania projektowe i plan pracy
 
-**Zadanie:** **Zebranie danych**  
+**Zadanie:** **Zebranie danych**
+**Skrótowa nazwa:** Zebranie danych    
 **Czas realizacji:** 16.03 - 30.03  
 **Opis:** Identyfikacja i ocena dostępnych źródeł danych, wstępna analiza ich przydatności i zawartości.  
 **Produkty:** Artefaktem potwierdzającym ukończenie zadania i zawierającym rezultaty przeprowadzonych działań będzie dokument "Analiza źródeł danych"  
 
-**Zadanie:** **Wybór atrybutów**  
+**Zadanie:** **Wybór atrybutów**
+**Skrótowa nazwa:** Wybór atrybutów    
 **Czas realizacji:** 30.03 - 13.04  
 **Opis:** Dogłębna analiza danych zawartych w źródłach i wybór kryteriów przyszłej analizy oraz selekcja tych atrybutów ze źródeł, które będą konieczne do realizacji celów projektowych.   
 **Produkty:** Artefaktem z tego zadania będzie dokument "Kryteria analizy"  
 
 **Zadanie:** **Opracowanie wspólnego formatu danych i schematu bazy**  
+**Skrótowa nazwa:** Wspólny format  
 **Czas realizacji:** 06.04 - 20.04  
 **Opis:** Stworzenie zgodnie z dokonaną wcześniej selekcją atrybutów wspólnego formatu danych. Obejmuje zarówno ujednolicenie formatu danych (np. data, sposób oznaczenia miejsca wypadku) jak i semantyki (np. obranie wspólnych określeń na warunki atmosferyczne panujące w momencie wypadku).  
 **Produkty:** W związku z tym zadaniem powstaną następujące artefakty: dokument "Projekt bazy danych" zawierający opis formatu i semantyki danych oraz schemat bazy danych.
 
 **Zadanie:** **Integracja danych i zapis do bazy**  
+**Skrótowa nazwa:** Integracja  
 **Czas realizacji:** 13.04 - 04.05  
 **Opis:** Ekstrakcja danych ze źródeł, transformacja do wspólnego formatu i załadowanie do bazy danych. Obejmuje utworzenie skryptów parsujących i konwertujących na wspólny format i wspólną semantykę.  
 **Produkty:** Produktami tego zadania będą skrypty oraz uzupełniona baza danych.  
 
-**Zadanie:** **Analiza danych**    
-**Czas realizacji:** 04.05 - 8.06  
+**Zadanie:** **Statystyczna analiza danych**  
+**Skrótowa nazwa:** Analiza statystyczna     
+**Czas realizacji:** 04.05 - 25.05  
 **Opis:** Statystyczna analiza danych w celu wyłonienia możliwych przyczyn wypadku, zgodna z określonymi wcześniej kryteriami.  
 **Produkty:** Realizacja tego zadania przejawi się w następujących produktach: skrypty przeprowadzające analizy, wykresy obrazujące przeprowadzone analizy, dokument "Raport z analiz", który będzie tworzony stopniowo, być może jako zbiór mniejszych dokumentów wraz z przeprowadzaniem kolejnych analiz oraz dokument "Wnioski z analiz", który będzie opisywał wnioski na temat przyczyn wypadków drogowych wyciągnięte na podstawie przeprowadzonych analiz.  
+
+**Zadanie:** **Zaawansowana analiza danych**    
+**Skrótowa nazwa:** Zaawansowana analiza  
+**Czas realizacji:** 18.05 - 8.06  
+**Opis:** Zaawansowana analiza danych w celu wyłonienia możliwych przyczyn wypadku, korzystająca z mechanizmów takich jak klasteryzacja czy wyszukiwanie wzorców częstych.  
+**Produkty:** Realizacja tego zadania przejawi się w następujących produktach: skrypty przeprowadzające analizy, wykresy obrazujące przeprowadzone analizy, dalsze części dokumentu "Raport z analiz", oraz dalsze części dokumentu "Wnioski z analiz" (patrz zadanie Statystyczna analiza danych).
 
 ### Ryzyko w projekcie
 
