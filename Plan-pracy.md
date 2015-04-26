@@ -36,6 +36,13 @@
 **Opis:** Zaawansowana analiza danych w celu wyłonienia możliwych przyczyn wypadku, korzystająca z mechanizmów takich jak klasteryzacja czy wyszukiwanie wzorców częstych.  
 **Produkty:** Realizacja tego zadania przejawi się w następujących produktach: skrypty przeprowadzające analizy, wykresy obrazujące przeprowadzone analizy, dalsze części dokumentu "Raport z analiz", oraz dalsze części dokumentu "Wnioski z analiz" (patrz zadanie Statystyczna analiza danych).
 
+### Wykres Gantta
+
+Opisane powyżej zadania zostały przedstawione na wykresie Gantta, zgodnie z przewidywanymi terminami ich wykonywania.
+
+![Diagram Gantta](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/gantt.png)
+
+
 ### Ryzyko w projekcie
 
 Prawdopodobieństwo wystąpienia oraz wpływ na projekt podane w skali 1-5
