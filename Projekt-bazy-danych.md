@@ -12,7 +12,7 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
 
 **Opis pól:**  
 * id - INT, klucz główny tabeli
-* timestamp - INT, czas
+* timestamp - INT, czas - TODO, w USA czasem nie ma godziny i minuty, co wtedy?
 * day_of_week - INT, dzień tygodnia
 * latitude - DECIMAL, szerokość geograficzna
 * longtitude - DECIMAL, długość geograficzna
