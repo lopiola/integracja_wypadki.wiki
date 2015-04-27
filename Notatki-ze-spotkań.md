@@ -1,3 +1,8 @@
+# 27.04.2015
+- kontynuować integrację
+- problemy napotkane podczas integracji
+- lista konkretnych hipotez
+
 # 20.04.2015
 - diagram gantta
 - pierwsza wersja bazy z możliwością prostych kwerend
