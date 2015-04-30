@@ -9,8 +9,17 @@ Niewielka cześć wypadków z USA nie posiada określonego czasu wystąpienia.
 Odrzucić wypadki z brakującymi danymi, ponieważ stanowią bardzo małą część rekordów (< 0.1%).
 
 ***
+
 **Problem**:
 Dane z USA publikowane są w różnych formatach w zależności od roku wystąpienia.
 
 **Rozwiązanie**:
 Poszukać bibliotek dla każdego używanego formatu i użyć ich do sprowadzenia danych do jednego formatu (CSV).
+
+***
+
+**Problem**:
+Znaczenie wartości atrybutów w danych z USA zmienia się w zależności od roku wystąpienia (np. wartość "4" w polu "ATMOSPHERIC CONDITIONS" znaczy "deszcz" w latah 1975 - 1990, natomiast w późniejszych latach "wiatr"). Część atrybutów przestaje być wspierana po jakimś czasie, natomiast część pojawia się dopiero w ostatnich latach. Ponadto, niektóry atrybuty przenoszone są pomiędzy różnymi bazami danych. 
+
+**Rozwiązanie**:
+Zaprojektować mechanizm, który pozwoli na wygodne mapowanie wartości atrybutów w zależności od roku wystąpienia i bazy źródłowej. Schemat mapowania mógłby być zapisywany w pliku, co pozwoli na łatwe parsowanie wszystkich danych po stworzeniu odpowiednich schematów.
