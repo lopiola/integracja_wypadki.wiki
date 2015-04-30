@@ -1,7 +1,6 @@
 Na tej stronie zebrano opis problemów i trudności napotkanych podczas parsowania i integrowania danych.
 
-## 1.
-### Problem:
+**Problem**:
 Nie można tuturutu
-### Rozwiązanie:
+**Rozwiązanie**:
 Umożliwić tuturutu
