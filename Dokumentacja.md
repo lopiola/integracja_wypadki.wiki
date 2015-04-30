@@ -12,3 +12,5 @@
    * [wersja 1.0](Kryteria-analizy) - 12.04.2015
 7. Projekt bazy danych
    * [wersja 0.2](Projekt-bazy-danych) - 12.04.2015
+8. Problemy podczas integracji
+   * [wersja 0.1](Problemy-podczas-integracji) - 29.04.2015
