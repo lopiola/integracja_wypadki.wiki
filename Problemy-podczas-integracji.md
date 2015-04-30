@@ -2,5 +2,6 @@ Na tej stronie zebrano opis problemów i trudności napotkanych podczas parsowan
 
 **Problem**:
 Nie można tuturutu
+
 **Rozwiązanie**:
 Umożliwić tuturutu
