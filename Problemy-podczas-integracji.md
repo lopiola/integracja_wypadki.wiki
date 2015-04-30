@@ -31,3 +31,22 @@ Bardzo duża ilość danych w zestawach z USA i GB.
 
 **Rozwiązanie**:
 Umieścić w bazie część danych z możliwie największym przekrojem jeśli chodzi o czas wystąpienia wypadku. W tym celu można odrzucić część wypadków z każdego roku, ale w taki sposób, aby uzyskać przykłady rekordów z różnych miesięcy.
+
+***
+
+**Problem**:
+Część rekordów posiada sporo nieokreślonych wartości atrybutów.
+
+**Rozwiązanie**:
+Ustalić limit nieokreślonych wartości, poniżej którego dane będą odrzucane. Należy kierować się tym, aby zostawić wypadki z wystarczającą do wnioskowania ilością informacji. Limit nie może być zbyt wysoki, aby nie spowodować odrzucenia dużej części danych.
+
+***
+
+**Problem**:
+Część atrybutów posiada bardzo duży zakres możliwych wartości, np. marka i model samochodu.
+
+**Rozwiązanie**:  
+Zastosować jakąś metodę przechowywania możliwych wartości, np. w plikach tekstowych albo tabeli bazy danych, aby łatwo było się do nich odnosić podczas parsowania danych.
+
+
+
