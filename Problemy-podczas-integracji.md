@@ -23,3 +23,11 @@ Znaczenie wartości atrybutów w danych z USA zmienia się w zależności od rok
 
 **Rozwiązanie**:
 Zaprojektować mechanizm, który pozwoli na wygodne mapowanie wartości atrybutów w zależności od roku wystąpienia i bazy źródłowej. Schemat mapowania mógłby być zapisywany w pliku, co pozwoli na łatwe parsowanie wszystkich danych po stworzeniu odpowiednich schematów.
+
+***
+
+**Problem**:
+Bardzo duża ilość danych w zestawach z USA i GB.
+
+**Rozwiązanie**:
+Umieścić w bazie część danych z możliwie największym przekrojem jeśli chodzi o czas wystąpienia wypadku. W tym celu można odrzucić część wypadków z każdego roku, ale w taki sposób, aby uzyskać przykłady rekordów z różnych miesięcy.
