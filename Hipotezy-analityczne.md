@@ -1,0 +1,2 @@
+## Cel dokumentu
+Niniejszy dokument ma na celu przedstawienie hipotez, które stawiamy sobie w projekcie przed preprowadzeniem analizy danych. Pod kątem tych własnie hipotez będziemy przeprowadzać analizy a następnie opisane zostaną wyniki i wnioski wraz z komentarzem, czy hipoteza została potwierdzona czy obalona i z czego wynika taki a nie inny rezultat.
