@@ -5,21 +5,21 @@ Niniejszy dokument ma na celu przedstawienie hipotez, które stawiamy sobie w pr
 
 W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutów na występowanie wypadków, ale także zweryfikować bardziej zaawansowane hipotezy dotyczące wpływu złożonych czynników na bezpieczeństwo na drodze.
 
-**Numer: ** 1  
-**Nazwa: ** Ograniczenie widoczności  
-**Treść: ** Czynniki ograniczające widoczność powinny mieć duży wpływ na wzrost liczby wypadków. W szczególności groźne są kombinacje takich czynników, przykładowo, niezwykle groźnymi warunkami na drodze są połączenie noc i mgła, czy noc i mgła i deszcz. Można w tę analizę włączyć jeszcze stan oświetlenia - brak oświetlenia na drodze może dodatkowo pogarszać warunki.
+**Numer:** 1  
+**Nazwa:** Ograniczenie widoczności  
+**Treść:** Czynniki ograniczające widoczność powinny mieć duży wpływ na wzrost liczby wypadków. W szczególności groźne są kombinacje takich czynników, przykładowo, niezwykle groźnymi warunkami na drodze są połączenie noc i mgła, czy noc i mgła i deszcz. Można w tę analizę włączyć jeszcze stan oświetlenia - brak oświetlenia na drodze może dodatkowo pogarszać warunki.
 
-**Numer: ** 2  
-**Nazwa: ** Ograniczenie widoczności i piesi  
-**Treść: ** Warunki ograniczenia widoczności mogą powodować większą liczbę wypadków z udziałem pieszych. Piesi są najmniej uprzywilejowanymi uczestnikami ruchu i są też w trudnych warunkach najmniej widoczni, szczególnie w wypadku braku odblasków.  
+**Numer:** 2  
+**Nazwa:** Ograniczenie widoczności i piesi  
+**Treść:** Warunki ograniczenia widoczności mogą powodować większą liczbę wypadków z udziałem pieszych. Piesi są najmniej uprzywilejowanymi uczestnikami ruchu i są też w trudnych warunkach najmniej widoczni, szczególnie w wypadku braku odblasków.  
 
-**Numer: ** 3  
-**Nazwa: ** Niesprzyjające warunki atmosferyczne a ostrożność kierowców   
-**Treść: ** Deszcz lub śnieg albo ich połączenie są groźnymi warunkami do jazdy. Dodatkowo silny wiatr może sprawić, iż kierowca ma ograniczoną kontrolę nad samochodem. Należy jednak sprawdzić, czy fakt, że w trudnych warunkach kierowcy jeżdżą zdecydowanie ostrożniej i nie decydują się na brawurowe zachowania tak często jak w dobrych warunkach nie sprawia, że wypadków tych nie jest tak dużo więcej jak można by się spodziewać.  
+**Numer:** 3  
+**Nazwa:** Niesprzyjające warunki atmosferyczne a ostrożność kierowców   
+**Treść:** Deszcz lub śnieg albo ich połączenie są groźnymi warunkami do jazdy. Dodatkowo silny wiatr może sprawić, iż kierowca ma ograniczoną kontrolę nad samochodem. Należy jednak sprawdzić, czy fakt, że w trudnych warunkach kierowcy jeżdżą zdecydowanie ostrożniej i nie decydują się na brawurowe zachowania tak często jak w dobrych warunkach nie sprawia, że wypadków tych nie jest tak dużo więcej jak można by się spodziewać.  
 
-**Numer: ** 4  
-**Nazwa: ** Złe warunki a przekraczanie prędkości   
-**Treść: ** W niesprzyjających warunkach (atmosferycznych i oświetleniowych) kierowcy będą rzadziej przekraczać prędkość niż w warunkach sprzyjających, stąd większy procent wypadków przy dodatkowym przekroczeniu prędkości będzie w  warunkach sprzyjających.
+**Numer:** 4  
+**Nazwa:** Złe warunki a przekraczanie prędkości   
+**Treść:** W niesprzyjających warunkach (atmosferycznych i oświetleniowych) kierowcy będą rzadziej przekraczać prędkość niż w warunkach sprzyjających, stąd większy procent wypadków przy dodatkowym przekroczeniu prędkości będzie w  warunkach sprzyjających.
 
 ### Rozkład atrybutów w różnych przedziałach czasowych
 
