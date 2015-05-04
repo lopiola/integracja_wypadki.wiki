@@ -21,19 +21,18 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 **Nazwa:** Złe warunki a przekraczanie prędkości   
 **Treść:** W niesprzyjających warunkach (atmosferycznych i oświetleniowych) kierowcy będą rzadziej przekraczać prędkość niż w warunkach sprzyjających, stąd większy procent wypadków przy dodatkowym przekroczeniu prędkości będzie w  warunkach sprzyjających.
 
-### Rozkład atrybutów w różnych przedziałach czasowych
+**Numer:** 5  
+**Nazwa:** Alkohol we krwi kierowcy a czas   
+**Treść:** Częściej wypadki spowodowane obecnością alkoholu we krwi kierowcy będą zdarzać się w okolicach świąt, wieczorami, w piatki i w weekendy.
 
-Ciekawą analizą do wykonania wydaje się rozkład czasowy wartości niektórych atrybutów. Rozważane przedziały czasowe mogą być różne:
-* pora dnia
-* dzień tygodnia
-* pora roku
-* rozkład dzienny w ciągu roku
+**Numer:** 6  
+**Nazwa:** Przekraczanie prędkości a czas   
+**Treść:** Rzadziej wypadki spowodowane przekroczeniem prędmkości przez klierowcę będą zdarzać się w zimie i na jesień niż w pozostałych porach roku, gdyż kierowcy są ostrożniejsi w trudniejszych warunkach.
 
-Porównanie można przeprowadzać między innymi pod następującymi względami:
-* procent wypadków z przekroczeniem prędkości
-* procent wypadków, gdzie kierowca miał alkohol we krwi
-* średnia liczba poszkodowanych w wypadku
-* procent wypadków z udziałem pieszych
-* liczba wypadków
+**Numer:** 7  
+**Nazwa:** Wypadki z udziałem pieszych a czas   
+**Treść:** Wypadki z udziałem pieszych mogą być częstsze w weekendy oraz na wiosnę i w lecie, wtedy pieszych na drogach jest więcej.
 
-Analiza taka może przynieść kilka bardzo ciekawych wniosków. Przykładowo badanie rozkładu dziennego w ciągu roku może pozwolić wskazać święta w trakcie których zwiększa się ilość wypadków bądź wypadków pod wpływem alkoholu. Przewidujemy, że więcej nieostrożnych i brawurowych kierowców (alkohol i przekraczanie prędkości) może być wieczorami czy w weekendy. Ciekawe może być też porównanie liczby wypadków pomiędzy porami roku, gorsze warunki zimowe powinny sprawić, ale być może jest to zrównoważone przez wzmożoną ostrożność i ograniczenie wyjeżdżania autem do minimum. Kryzysowe mogą się okazać np.okresy przejściowe między jesienią a zimą.
+**Numer:** 8  
+**Nazwa:** Liczba wypadków a czas   
+**Treść:** W ciągu dnia wypadków może być więcej w godzinach szczytu, wieczorem w okolicach zmroku, kiedy widoczność jest najgorsza. W ciągu roku mogłoby być ich więcej w zimie, z powodu gorszych warunków. W skali roku na poziomie dni może ich być njawięcej w okolicach świąt, gdyż jest wtedy wzmożony ruch i więcej pijanych kierowców (patrz hipoteza 5). 
