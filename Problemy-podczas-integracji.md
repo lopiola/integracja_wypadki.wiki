@@ -48,5 +48,13 @@ Część atrybutów posiada bardzo duży zakres możliwych wartości, np. marka 
 **Rozwiązanie**:  
 Zastosować jakąś metodę przechowywania możliwych wartości, np. w plikach tekstowych albo tabeli bazy danych, aby łatwo było się do nich odnosić podczas parsowania danych.
 
+***
+
+**Problem**:
+Dane z Wielkiej Brytanii nie mają dokładnego wieku osób, tylko zakwalifikowanie do przedziału wiekowego. Ponadto okazuje się że może danych o wieku nie być w ogóle.
+
+**Rozwiązanie**:  
+Zastąpić przedział wiekowy reprezentatywną wartością - np. średnią, albo losować wartość z przedziału wiekowego z rozkładem jednostajnym. Tam gdzie wiek nie jest dostępny, zapisujemy do bazy wiek ujemny, tak aby było wiadomo, iż brak tu danych.
+
 
 
