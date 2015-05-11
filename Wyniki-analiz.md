@@ -26,9 +26,15 @@ TAK:  1.13%
 NIE:  98.39%    
 BD:   0.48%
 
-# Czas
+### Czas
 
+**Dzień tygodnia:**  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week.png)
 
+### Osoby
+
+**Wiek:**  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/age.png)
 
 
 ## Proste analizy 
