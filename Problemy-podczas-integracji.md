@@ -56,5 +56,12 @@ Dane z Wielkiej Brytanii nie mają dokładnego wieku osób, tylko zakwalifikowan
 **Rozwiązanie**:  
 Zastąpić przedział wiekowy reprezentatywną wartością - np. średnią, albo losować wartość z przedziału wiekowego z rozkładem jednostajnym. Tam gdzie wiek nie jest dostępny, zapisujemy do bazy wiek ujemny, tak aby było wiadomo, iż brak tu danych.
 
+***
+
+**Problem**:
+Dane z Wielkiej Brytanii nie mają danych o wszystkich pasażerach. Niektóre pojazdy posiadają według dostępnych danych 0 pasażerów.
+
+**Rozwiązanie**:  
+Ignorować wartość tego pola dla danych z Wielkiej Brytanii. Niemożliwe jest uzupełnienie tych danych a szkoda stracić wartość badawczą jaką ten atrybut daje dla danych z USA.
 
 
