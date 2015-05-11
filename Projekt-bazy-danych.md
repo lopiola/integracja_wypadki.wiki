@@ -39,7 +39,7 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * SNOW
     * ICE
     * FLOOD
-    * OTHER
+    * OTHER (oil, mud, sand, gravel)
     * UNKNOWN
 * snow - STRING, śnieg
     * YES - dangerous wind conditions
@@ -68,8 +68,6 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * STOP_SIGN
     * YIELD_OR_NONE
     * UNKNOWN
-* other_conditions
-
 
 ### Vehicle 
 
