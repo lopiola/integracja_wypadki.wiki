@@ -67,6 +67,7 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * SIGNAL_MALF - nie działające światła
     * STOP_SIGN
     * YIELD_OR_NONE
+    * AUTH_PERSON
     * UNKNOWN
 
 ### Vehicle 
