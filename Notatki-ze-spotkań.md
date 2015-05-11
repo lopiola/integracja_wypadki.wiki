@@ -1,3 +1,8 @@
+# 11.05.2015
+- zrobić wykresy per kraj i zbiorcze
+- sprawdzić wiek kierujących biorących udział w wypadkach
+- dalsze analizy statystyczne
+
 # 27.04.2015
 - kontynuować integrację
 - problemy napotkane podczas integracji
