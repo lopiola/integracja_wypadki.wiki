@@ -12,11 +12,16 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
 
 **Opis pól:**  
 * id - INT, klucz główny tabeli
-* timestamp - INT, czas - TODO, w USA czasem nie ma godziny i minuty, co wtedy?
+* timestamp - TIMESTAMP
 * day_of_week - INT, dzień tygodnia
 * latitude - DECIMAL, szerokość geograficzna
 * longtitude - DECIMAL, długość geograficzna
-* relation_to_junction - TODO 
+* relation_to_junction - STRING
+    * NON_JUNCTION
+    * INTERSECTION
+    * DRIVEWAY - podjazd / prywatna droga
+    * RAMP - wjazd / zjazd z autostrady 
+    * UNKNOWN
 * persons_count - INT, liczba uczestników w wypadku
 * fatalities_count - INT, liczba ofiar śmiertelnych wypadku
 * vehicles_count - INT, liczba pojazdów biorących udział w wypadku
@@ -28,7 +33,14 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * UNCLASSIFIED
     * UNKNOWN
 * speed_limit - INT, wartość ograniczenia prędkości na drodze [km/h] 
-* surface_cond - STRING, stan nawierzchni TODO
+* surface_cond - STRING, stan nawierzchni
+    * DRY
+    * WET
+    * SNOW
+    * ICE
+    * FLOOD
+    * OTHER
+    * UNKNOWN
 * snow - STRING, śnieg
     * YES - dangerous wind conditions
     * NO
