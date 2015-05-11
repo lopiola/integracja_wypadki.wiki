@@ -66,7 +66,6 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
     * TRAFFIC_SIGNAL
     * SIGNAL_MALF - nie działające światła
     * STOP_SIGN
-    * YIELD_OR_NONE
     * AUTH_PERSON - osoba uprawniona do kierowania ruchem
     * NONE - jeżeli wypadek nie na skrzyżowaniu
     * UNKNOWN
