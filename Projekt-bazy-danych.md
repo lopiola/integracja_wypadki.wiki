@@ -127,7 +127,6 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * STARTING
     * CURVING
     * UNKNOWN
-* prior_location - STRING, TODO
 * driver_drinking - STRING, obecność alkoholu we krwi kierowcy
     * YES
     * NO
@@ -139,8 +138,6 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * GAS
     * OTHER    
     * UNKNOWN
-* make - STRING, marka
-* model - STRING, model
 
 ### Person 
 
