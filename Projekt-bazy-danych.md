@@ -76,7 +76,14 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
 **Opis pól:**
 * acc_id - INT, klucz obcy z tabeli _Accident_ realizujący relację 1:n, wypadek w jakim brał udział dany pojazd
 * id - INT, klucz główny tabeli
-* type - STRING, typ pojazdu TODO
+* type - STRING
+    * CAR
+    * MOTORCYCLE
+    * BUS
+    * CARGO
+    * AGRICULTURAL
+    * OTHER
+    * UNKNOWN
 * driver_sex - STRING, płeć kierowcy
     * MALE
     * FEMALE
@@ -106,7 +113,20 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * RIGHT_SIDE
     * NON_COLLISION
     * UNKNOWN
-* maneuver - STRING, manewr wykonywany przez kierowcę w momencie wypadku (pre-event movement) TODO
+* maneuver - STRING
+    * STRAIGHT
+    * PARKED
+    * REVERSING
+    * U_TURN
+    * LEFT
+    * RIGHT
+    * CHANGING_LANE
+    * OVERTAKING
+    * HELD_UP
+    * STOPPING
+    * STARTING
+    * CURVING
+    * UNKNOWN
 * prior_location - STRING, TODO
 * driver_drinking - STRING, obecność alkoholu we krwi kierowcy
     * YES
