@@ -22,7 +22,7 @@ Rok:
 Miesiąc:  
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_gb.png)
 
-Dzień:
+Dzień:  
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_gb.png)
 
 ### Pogoda:
