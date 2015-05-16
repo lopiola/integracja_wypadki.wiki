@@ -4,6 +4,19 @@ Niniejszy dokument ma na celu przestawienie wyników analiz danych oraz weryfika
 
 ## Proste statystyki
 
+### Wielka Brytania:
+
+**Ilość danych**
+Wypadki: 127 245  
+Pojazdy: 217 595  
+Ofiary: 253 528
+
+**Wypadki w czasie**
+
+Dzień tygodnia:   
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_gb.png)
+
+
 ### Pogoda:
 
 Śnieg  
