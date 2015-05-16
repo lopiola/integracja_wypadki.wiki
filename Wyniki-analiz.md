@@ -16,6 +16,14 @@ Ofiary: 253 528
 Dzień tygodnia:   
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_gb.png)
 
+Rok:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_gb.png)
+
+Miesiąc:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_gb.png)
+
+Dzień:
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_gb.png)
 
 ### Pogoda:
 
