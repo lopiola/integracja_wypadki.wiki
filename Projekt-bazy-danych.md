@@ -114,7 +114,7 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * RIGHT_SIDE
     * NON_COLLISION
     * UNKNOWN
-* maneuver - STRING
+* maneuver - STRING - dla USA dane te występują tylko w latach 1982 - 2008.
     * STRAIGHT
     * PARKED
     * REVERSING
