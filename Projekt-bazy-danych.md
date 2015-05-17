@@ -132,7 +132,7 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * YES
     * NO
     * UNKNOWN
-* fuel_type - STRING, rodzaj paliwa
+* fuel_type - STRING, rodzaj paliwa - dla USA, do roku 2009, te dane zbierane były tylko dla ciężarówek.
     * DIESEL
     * PETROL
     * HYBRID
