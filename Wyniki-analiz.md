@@ -25,6 +25,23 @@ Miesiąc:
 Dzień:  
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_gb.png)
 
+Bardzo niska wartość jest dla 29.02 - występuje tylko w latach przestępnych i istotnie jest to wartość średnio 4 razy mniejsza.
+
+Lokalne "piki":
+* 21.01
+* 01.03
+* 18.04
+* 01.05
+* 15.08
+* 07.09
+* 20.10
+* 30.10
+* 05.12
+* 21.12
+
+Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawdopodobnie faktem, że w tym okresie znacznie mniej osób jeździ do pracy i spędza więcej czasu w domu z rodziną.
+  
+
 ### Pogoda:
 
 Śnieg  
