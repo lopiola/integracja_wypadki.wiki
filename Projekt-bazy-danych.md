@@ -95,7 +95,7 @@ Tabela zawierająca dane na temat pojazdów biorących udział w wypadku i ich k
     * YES
     * NO
     * UNKNOWN
-* skidded - STRING, okoliczności dotyczące poślizgu
+* skidded - STRING, okoliczności dotyczące poślizgu - dla USA dane te występują tylko w latach 2010 - 2013.
     * YES
     * NO
     * UNKNOWN
