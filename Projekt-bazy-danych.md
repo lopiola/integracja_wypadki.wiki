@@ -14,8 +14,8 @@ Tabela zawierająca dane i okoliczności dotyczące wypadku
 * id - INT, klucz główny tabeli
 * timestamp - TIMESTAMP
 * day_of_week - INT, dzień tygodnia
-* latitude - DECIMAL, szerokość geograficzna
-* longtitude - DECIMAL, długość geograficzna
+* latitude - DECIMAL, szerokość geograficzna - dla USA dane dopiero od 1999
+* longtitude - DECIMAL, długość geograficzna - dla USA dane dopiero od 1999
 * relation_to_junction - STRING
     * NON_JUNCTION
     * INTERSECTION
