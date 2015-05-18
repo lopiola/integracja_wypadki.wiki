@@ -57,9 +57,9 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 **Ilość danych**
 
-Wypadki:  
-Pojazdy:  
-Ofiary:  
+Wypadki: 1 205 588  
+Pojazdy: 1 807 561  
+Ofiary: 3 159 723  
 
 **Wypadki w czasie**
 
@@ -79,9 +79,9 @@ Dzień:
 
 **Ilość danych**
 
-Wypadki:  
-Pojazdy:  
-Ofiary:  
+Wypadki: 1 332 833   
+Pojazdy: 2 042 554   
+Ofiary:  3 479 069  
 
 **Wypadki w czasie**
 
