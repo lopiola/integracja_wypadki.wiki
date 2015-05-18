@@ -56,6 +56,7 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 ### Stany Zjednoczone:
 
 **Ilość danych**
+
 Wypadki:  
 Pojazdy:  
 Ofiary:  
