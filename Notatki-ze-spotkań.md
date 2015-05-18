@@ -1,3 +1,9 @@
+# 18.05.2015
+- uzupełnić dane z usa z 3 lat
+- uaktualnić wykresy
+- rozpocząć weryfikację hipotez
+- rozszerzyć analizę statystyczną (np. godzinowa, pijani kierowcy, warunki atmosferyczne)
+
 # 11.05.2015
 - zrobić wykresy per kraj i zbiorcze
 - sprawdzić wiek kierujących biorących udział w wypadkach
