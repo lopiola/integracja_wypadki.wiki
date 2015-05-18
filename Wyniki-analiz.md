@@ -53,6 +53,28 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/age_gb.png)
 
+### Dane zbiorcze:
+
+**Ilość danych**
+
+Wypadki:  
+Pojazdy:  
+Ofiary:  
+
+**Wypadki w czasie**
+
+Dzień tygodnia:   
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week.png)
+
+Rok:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year.png)
+
+Miesiąc:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month.png)
+
+Dzień:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day.png)
+
 ### Pogoda:
 
 Śnieg  
