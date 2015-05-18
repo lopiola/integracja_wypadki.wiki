@@ -53,6 +53,27 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/age_gb.png)
 
+### Stany Zjednoczone:
+
+**Ilość danych**
+Wypadki:  
+Pojazdy:  
+Ofiary:  
+
+**Wypadki w czasie**
+
+Dzień tygodnia:   
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_usa.png)
+
+Rok:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_usa.png)
+
+Miesiąc:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_usa.png)
+
+Dzień:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_usa.png)
+
 ### Dane zbiorcze:
 
 **Ilość danych**
