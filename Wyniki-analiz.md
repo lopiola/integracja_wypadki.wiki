@@ -40,7 +40,14 @@ Lokalne "piki":
 * 21.12
 
 Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawdopodobnie faktem, że w tym okresie znacznie mniej osób jeździ do pracy i spędza więcej czasu w domu z rodziną.
-  
+
+**Ograniczenie prędkości**  
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/speed_limit_gb.png)
+
+**Wiek kierowcy**
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/driver_age_gb.png)
 
 ### Pogoda:
 
