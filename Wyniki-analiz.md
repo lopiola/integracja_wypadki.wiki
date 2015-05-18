@@ -64,16 +64,16 @@ Ofiary:
 **Wypadki w czasie**
 
 Dzień tygodnia:   
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_both.png)
 
 Rok:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_both.png)
 
 Miesiąc:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_both.png)
 
 Dzień:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_both.png)
 
 ### Pogoda:
 
