@@ -49,6 +49,10 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/driver_age_gb.png)
 
+**Wiek ofiar**
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/age_gb.png)
+
 ### Pogoda:
 
 Śnieg  
