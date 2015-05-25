@@ -24,6 +24,9 @@ Miesiąc:
 Dzień:  
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_year.png)
 
+Godzina:
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/hour.png)
+
 Bardzo niska wartość jest dla 29.02 - występuje tylko w latach przestępnych i istotnie jest to wartość średnio 4 razy mniejsza.
 
 Lokalne "piki" - **USA**:
