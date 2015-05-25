@@ -1,3 +1,6 @@
+# 25.05.2015
+- 
+
 # 18.05.2015
 - uzupełnić dane z usa z 3 lat
 - uaktualnić wykresy
