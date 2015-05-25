@@ -30,9 +30,16 @@ Lokalne "piki" - **USA**:
 * 01.01
 * 03.07
 * 04.07
-
-
-
+* 02.08
+* 03.08
+* 31.10
+* 01.11
+* 20.12
+* 21.12
+* 22.12
+* 23.12
+* 24.12
+* 31.12
 
 Lokalne "piki" - **GB**:
 * 21.01
@@ -50,60 +57,14 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 **Ograniczenie prędkości**  
 
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/speed_limit_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/speed_limit.png)
 
 **Wiek kierowcy**
 
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/driver_age_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/driver_age.png)
 
-**Wiek ofiar**
+**Wiek uczestników wypadku**
 
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/age_gb.png)
-
-### Stany Zjednoczone:
-
-**Ilość danych**
-
-Wypadki: 1 205 588  
-Pojazdy: 1 807 561  
-Ofiary: 3 159 723  
-
-**Wypadki w czasie**
-
-Dzień tygodnia:   
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_usa.png)
-
-Rok:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_usa.png)
-
-Miesiąc:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_usa.png)
-
-Dzień:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_usa.png)
-
-### Dane zbiorcze:
-
-**Ilość danych**
-
-Wypadki: 1 332 833   
-Pojazdy: 2 042 554   
-Ofiary:  3 479 069  
-
-**Wypadki w czasie**
-
-Dzień tygodnia:   
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_both.png)
-
-Rok:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_both.png)
-
-Miesiąc:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_both.png)
-
-Dzień:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_both.png)
-
-## Proste analizy 
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/person_age.png)
 
 
