@@ -23,7 +23,7 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 
 **Numer:** 5  
 **Nazwa:** Alkohol we krwi kierowcy a czas   
-**Treść:** Częściej wypadki spowodowane obecnością alkoholu we krwi kierowcy będą zdarzać się w okolicach świąt, wieczorami, w piatki i w weekendy.
+**Treść:** Częściej wypadki spowodowane obecnością alkoholu we krwi kierowcy będą zdarzać się w okolicach świąt, wieczorami i w weekendy.
 
 **Numer:** 6  
 **Nazwa:** Przekraczanie prędkości a czas   
@@ -39,7 +39,15 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 
 ## Weryfikacja hipotez
 
-Hipoteza numer 8:
+**Numer:** 5  
+**Nazwa:** Pijani kierowcy a czas 
+**Weryfikacja:** 
+
+Postawiona hipoteza sprawdziła się. Wyraźny wzrost procentowego udziału wypadków spowodowanych przez pijanych kierowców obserwujemy w weekend - zarówno w sobotę jak i w niedzielę jest to ok. 45% a więc bardzo wysoka wartość. Patrząc na rozkład godzinny, widzimy wyraźny stały wzrost aż do godziny 2 gdzie wartość osiąga maksimum w okolicach bardzo wysokiej wartości 68%, który następnie gwałtownie spada aż do minimum w godzinach porannych (8 - 10). W ciągu roku najbardziej wybija się 1 stycznia z wartością ponad 50% oraz święto niepodległości 4 lipca (47%). Nieznaczny wzrost notujemy również pod koniec roku, w okolicach świąt Bożego Narodzenia.
+
+**Numer:** 8  
+**Nazwa:** Liczba wypadków a czas  
+**Weryfikacja:** 
 
 Hipoteza analityczna dotycząca liczby wypadków w czasie w znacznej mierze się potwierdziła. Podzielimy wyniki tej analizy w zależności od rozważanych wymiarów czasowych
 
