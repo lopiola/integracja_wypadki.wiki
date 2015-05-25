@@ -4,11 +4,11 @@ Niniejszy dokument ma na celu przestawienie wyników analiz danych oraz weryfika
 
 ## Proste statystyki
 
-| Ilość danych | Wypadki       | Pojazdy       | Ofiary        |
-|--------------|---------------|---------------|---------------|
-| USA          |    1 205 588  | 1 807 561     | 3 159 723     |
-| GB           | 127 245       | 217 595       | 127 245       |
-| **USA + GB** | **1 332 833** | **2 042 554** | **3 479 069** |
+| Ilość danych | Wypadki       | Pojazdy       | Uczestniczący | Ofiary        |
+|--------------|---------------|---------------|---------------|---------------|
+| USA          | 1 300 141     | 1 947 730     | 3 430 324     | 1 450 505     |
+| GB           | 127 245       | 217 595       | 253 528       | 138 674       |
+| **USA + GB** | **1 427 386** | **2 183 616** | **3 683 852** | 1 589 179     |
 
 **Analiza wypadków w czasie**
 
