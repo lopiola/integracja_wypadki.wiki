@@ -26,10 +26,6 @@ Dzień:
 
 Bardzo niska wartość jest dla 29.02 - występuje tylko w latach przestępnych i istotnie jest to wartość średnio 4 razy mniejsza.
 
-Godzina:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/hour.png)
-
-
 Lokalne "piki" - **USA**:
 * 01.01
 * 03.07
@@ -59,6 +55,9 @@ Lokalne "piki" - **GB**:
 
 Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawdopodobnie faktem, że w tym okresie znacznie mniej osób jeździ do pracy i spędza więcej czasu w domu z rodziną.
 
+Godzina:  
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/hour.png)
+
 **Ograniczenie prędkości**  
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/speed_limit.png)
@@ -71,4 +70,18 @@ Ciekawy jest spadek liczby wypadków w ostatnich dniach roku - spowodowany prawd
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/person_age.png)
 
+**Kierowcy pod wpływem alkoholu**  
 
+Dane o obecności alkoholu we krwi kierowcy są dostępne jedynie dla danych z USA.
+
+Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu dnia  
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/hour.png)
+
+Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu tygodnia  
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/day_of_week.png)
+
+Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu roku  
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/day_of_year.png)
