@@ -1,5 +1,8 @@
 # 25.05.2015
-- 
+- Dokument per hipoteza - poukładać wyniki
+- Opisy do każdego z wykresów w wynikach analizy
+- Wykres w zależności od typu drogi
+- Przekraczanie prędkości - sparsować i zanalizować
 
 # 18.05.2015
 - uzupełnić dane z usa z 3 lat
