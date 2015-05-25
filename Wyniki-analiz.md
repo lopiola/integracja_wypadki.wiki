@@ -74,14 +74,8 @@ Godzina:
 
 Dane o obecności alkoholu we krwi kierowcy są dostępne jedynie dla danych z USA.
 
-Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu dnia  
-
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/hour.png)
 
-Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu tygodnia  
-
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/day_of_week.png)
-
-Procent wypadków z udziałem kierowcy pod wpływem alkoholu w ciągu roku  
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/drunk_drivers/day_of_year.png)
