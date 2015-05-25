@@ -4,30 +4,37 @@ Niniejszy dokument ma na celu przestawienie wyników analiz danych oraz weryfika
 
 ## Proste statystyki
 
-### Wielka Brytania:
+| Ilość danych | Wypadki       | Pojazdy       | Ofiary        |
+|--------------|---------------|---------------|---------------|
+| USA          |    1 205 588  | 1 807 561     | 3 159 723     |
+| GB           | 127 245       | 217 595       | 127 245       |
+| **USA + GB** | **1 332 833** | **2 042 554** | **3 479 069** |
 
-**Ilość danych**
-Wypadki: 127 245  
-Pojazdy: 217 595  
-Ofiary: 253 528
-
-**Wypadki w czasie**
+**Analiza wypadków w czasie**
 
 Dzień tygodnia:   
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_week.png)
 
 Rok:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/year.png)
 
 Miesiąc:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/month.png)
 
 Dzień:  
-![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_gb.png)
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/day_of_year.png)
 
 Bardzo niska wartość jest dla 29.02 - występuje tylko w latach przestępnych i istotnie jest to wartość średnio 4 razy mniejsza.
 
-Lokalne "piki":
+Lokalne "piki" - **USA**:
+* 01.01
+* 03.07
+* 04.07
+
+
+
+
+Lokalne "piki" - **GB**:
 * 21.01
 * 01.03
 * 18.04
