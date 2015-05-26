@@ -2,7 +2,7 @@
 
 **Numer:** 8  
 **Nazwa:** Liczba wypadków a czas   
-**Treść:** W ciągu dnia wypadków może być więcej w godzinach szczytu, wieczorem w okolicach zmroku, kiedy widoczność jest najgorsza. W ciągu roku mogłoby być ich więcej w zimie, z powodu gorszych warunków. W skali roku na poziomie dni może ich być njawięcej w okolicach świąt, gdyż jest wtedy wzmożony ruch i więcej pijanych kierowców (patrz [hipoteza 5](Hipoteza 5)). 
+**Treść:** W ciągu dnia wypadków może być więcej w godzinach szczytu, wieczorem w okolicach zmroku, kiedy widoczność jest najgorsza. W ciągu roku mogłoby być ich więcej w zimie, z powodu gorszych warunków. W skali roku na poziomie dni może ich być njawięcej w okolicach świąt, gdyż jest wtedy wzmożony ruch i więcej pijanych kierowców (patrz [hipoteza 5](Hipoteza-5)). 
 
 
 ## Wyniki związane z hipotezą
