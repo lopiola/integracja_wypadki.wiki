@@ -1,8 +1,10 @@
 ## Cel dokumentu
 
-Niniejszy dokument ma na celu przestawienie wyników analiz danych oraz weryfikację na podstawie danych hipotez postawionych w poprzednich dokumentach. 
+Niniejszy dokument ma na celu przestawienie wyników przeprowadzonych analiz danych.
 
 ## Proste statystyki
+
+Poniższa tabela przedstawia proste statystyki liczbowe dotyczące zgromadzonych danych. Widzimy dysproporcję pomiędzy ilośćią danych pochodzących z USA a ilością danych z Wielkiej Brytanii. Wynika z niej podejście do analizy, w którym przeprowadzamy badania osobno na dancyh z USA, osobno z Wielkiej Brytanii a następnie na danych połączonych. Należy jednak mieć na uwadze, że dane połączone są mocno zdominowane przez dane z USA. 
 
 | Ilość danych | Wypadki       | Pojazdy       | Uczestniczący | Ofiary        |
 |--------------|---------------|---------------|---------------|---------------|
