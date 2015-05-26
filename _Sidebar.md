@@ -9,6 +9,7 @@
    * [Problemy podczas integracji](Problemy-podczas-integracji)
    * [Hipotezy analityczne](Hipotezy-analityczne)
        * [Hipoteza 5](Hipoteza-5)
+       * [Hipoteza 6](Hipoteza-6)
        * [Hipoteza 8](Hipoteza-8)
        * [Hipoteza 9](Hipoteza-9)
    * [Wyniki analiz](Wyniki-analiz)
