@@ -27,7 +27,7 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 
 **Numer:** 6  
 **Nazwa:** Przekraczanie prędkości a czas   
-**Treść:** Rzadziej wypadki spowodowane przekroczeniem prędmkości przez klierowcę będą zdarzać się w zimie i na jesień niż w pozostałych porach roku, gdyż kierowcy są ostrożniejsi w trudniejszych warunkach.
+**Treść:** Rzadziej wypadki spowodowane przekroczeniem prędkości przez kierowcę będą zdarzać się w zimie i na jesień niż w pozostałych porach roku, gdyż kierowcy są ostrożniejsi w trudniejszych warunkach.
 
 **Numer:** 7  
 **Nazwa:** Wypadki z udziałem pieszych a czas   
