@@ -37,6 +37,10 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 **Nazwa:** Liczba wypadków a czas   
 **Treść:** W ciągu dnia wypadków może być więcej w godzinach szczytu, wieczorem w okolicach zmroku, kiedy widoczność jest najgorsza. W ciągu roku mogłoby być ich więcej w zimie, z powodu gorszych warunków. W skali roku na poziomie dni może ich być njawięcej w okolicach świąt, gdyż jest wtedy wzmożony ruch i więcej pijanych kierowców (patrz hipoteza 5). 
 
+**Numer:** 9  
+**Nazwa:** Wypadki a wiek kierowców  
+**Treść:** Najwięcej wypadków będzie powodowanych przez kierowców młodych ze względu na brawurę i brak doświadczenia.
+
 ## Weryfikacja hipotez
 
 **Numer:** 5  
