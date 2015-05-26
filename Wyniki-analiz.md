@@ -107,3 +107,14 @@ SR | 4283 | 0,33% | 0 | 0,00% | 4283 | 0,30% |
 SRF | 12 | 0,00% | 0 | 0,00% | 12 | 0,00% |
 SRW | 78 | 0,01% | 0 | 0,00% | 78 | 0,01% |
 SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
+
+**Prędkość**
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed.png)
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_hour.png)
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_day_of_week.png)
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_day_of_year.png)
+
