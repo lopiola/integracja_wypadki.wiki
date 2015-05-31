@@ -120,3 +120,6 @@ SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_day_of_year.png)
 
+**Oświetlenie**
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/lighting/lighting.png)
