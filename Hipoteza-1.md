@@ -1,0 +1,42 @@
+## Opis hipotezy
+
+**Numer:** 1  
+**Nazwa:** Ograniczenie widoczności  
+**Treść:** Czynniki ograniczające widoczność powinny mieć duży wpływ na wzrost liczby wypadków. W szczególności groźne są kombinacje takich czynników, przykładowo, niezwykle groźnymi warunkami na drodze są połączenie noc i mgła, czy noc i mgła i deszcz. Można w tę analizę włączyć jeszcze stan oświetlenia - brak oświetlenia na drodze może dodatkowo pogarszać warunki.
+
+## Wyniki związane z hipotezą
+
+**Warunki pogodowe**
+
+Udział wypadków z różnymi kombinacjami warunków pogodowych  
+S - Snow  
+W - Wind  
+R - Rain  
+F - Fog  
+
+CONDS | USA | USA % | GB | GB % | USA+GB | USA+GB % |
+------|-----|-------|----|------|--------|----------|
+NONE | 1142653 | 88,17% | 104834 | 82,98% | 1247487 | 87,71% |
+F | 17222 | 1,33% | 1306 | 1,03% | 18528 | 1,30% |
+W | 445 | 0,03% | 2798 | 2,21% | 3243 | 0,23% |
+WF | 2 | 0,00% | 0 | 0,00% | 2 | 0,00% |
+R | 108652 | 8,38% | 14463 | 11,45% | 123115 | 8,66% |
+RF | 1444 | 0,11% | 0 | 0,00% | 1444 | 0,10% |
+RW | 65 | 0,01% | 2177 | 1,72% | 2242 | 0,16% |
+RWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
+S | 19108 | 1,47% | 565 | 0,45% | 19673 | 1,38% |
+SF | 7 | 0,00% | 0 | 0,00% | 7 | 0,00% |
+SW | 2005 | 0,15% | 191 | 0,15% | 2196 | 0,15% |
+SWF | 6 | 0,00% | 0 | 0,00% | 6 | 0,00% |
+SR | 4283 | 0,33% | 0 | 0,00% | 4283 | 0,30% |
+SRF | 12 | 0,00% | 0 | 0,00% | 12 | 0,00% |
+SRW | 78 | 0,01% | 0 | 0,00% | 78 | 0,01% |
+SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
+
+## Weryfikacja i wnioski
+
+Analiza tabeli dotyczącej wpływu warunków pogodowych na liczbę wypadków pokazuje, że pod tym względem hipoteza sprawdza się w ograniczonym zakresie, prawie 80 - 90% wypadków występuje przy pogodzie nieutrudniającej jazdy. Warto zauważyć wyższą wartość procentową wypadków w trakcie deszczu dla Wielkiej Brytanii - związane jest to zapewne z faktem, że pogoda Wielkiej Brytanii jest stosunkowo często deszczowa. 
+
+Wydaje się, że zła pogoda podwyższa nieco liczbę wypadków. W deszczowej Wielkiej Brytanii możemy się spodziewać, że deszcz pada przez przynajmniej 10% czasu. Oznacza to, że udział wypadków przy pogodzie deszczowej jest trochę wyższy niż statystycznie uzadaniony i deszcz przyczynia się do zwiększenia liczby wypadków. Z drugiej strony analiza [hipotezy 8](Hipoteza-8) pokazuje, że rozkład wypadków w miesiącach różni się między USA i Wielką Brytanią. W miesiącach najbardziej deszczowych (październik, listopad, grudzień) mamy do czynienia z podwyższeniem liczby wypadków w Wielkiej Brytanii, w USA za to największa jest liczba wypadków w miesiącach wakacyjnych (lipiec, sierpień), kiedy warunki do jazdy powinny być nalepsze. 
+
+Liczba wypadków przy opadach śniegu jest procentowo większy w USA. Ma to sens, jako że w łagodnym klimacie Wielkiej Brytanii śnieg pada niezwykle rzadko. Wartości te sugerują, że śnieg również wpływa na zwiększenie prawdopodobieństwa wypadków. Wartości te wydają się być wyższe niż te statystycznie uzasadnione.
