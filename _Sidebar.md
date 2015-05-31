@@ -10,6 +10,7 @@
    * [Hipotezy analityczne](Hipotezy-analityczne)
        * [Hipoteza 1](Hipoteza-1)
        * [Hipoteza 3](Hipoteza-3)
+       * [Hipoteza 4](Hipoteza-4)
        * [Hipoteza 5](Hipoteza-5)
        * [Hipoteza 6](Hipoteza-6)
        * [Hipoteza 8](Hipoteza-8)
