@@ -33,6 +33,11 @@ SRF | 12 | 0,00% | 0 | 0,00% | 12 | 0,00% |
 SRW | 78 | 0,01% | 0 | 0,00% | 78 | 0,01% |
 SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 
+**Oświetlenie**
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/lighting/lighting.png)
+
+
 ## Weryfikacja i wnioski
 
 Analiza tabeli dotyczącej wpływu warunków pogodowych na liczbę wypadków pokazuje, że pod tym względem hipoteza sprawdza się w ograniczonym zakresie, prawie 80 - 90% wypadków występuje przy pogodzie nieutrudniającej jazdy. Warto zauważyć wyższą wartość procentową wypadków w trakcie deszczu dla Wielkiej Brytanii - związane jest to zapewne z faktem, że pogoda Wielkiej Brytanii jest stosunkowo często deszczowa. 
@@ -40,3 +45,5 @@ Analiza tabeli dotyczącej wpływu warunków pogodowych na liczbę wypadków pok
 Wydaje się, że zła pogoda podwyższa nieco liczbę wypadków. W deszczowej Wielkiej Brytanii możemy się spodziewać, że deszcz pada przez przynajmniej 10% czasu. Oznacza to, że udział wypadków przy pogodzie deszczowej jest trochę wyższy niż statystycznie uzadaniony i deszcz przyczynia się do zwiększenia liczby wypadków. Z drugiej strony analiza [hipotezy 8](Hipoteza-8) pokazuje, że rozkład wypadków w miesiącach różni się między USA i Wielką Brytanią. W miesiącach najbardziej deszczowych (październik, listopad, grudzień) mamy do czynienia z podwyższeniem liczby wypadków w Wielkiej Brytanii, w USA za to największa jest liczba wypadków w miesiącach wakacyjnych (lipiec, sierpień), kiedy warunki do jazdy powinny być nalepsze. 
 
 Liczba wypadków przy opadach śniegu jest procentowo większy w USA. Ma to sens, jako że w łagodnym klimacie Wielkiej Brytanii śnieg pada niezwykle rzadko. Wartości te sugerują, że śnieg również wpływa na zwiększenie prawdopodobieństwa wypadków. Wartości te wydają się być wyższe niż te statystycznie uzasadnione.
+
+Wykresy dotyczące oświetlenia pokazują, że ciemność wpływa na wzrost liczby wypadków. Wniosek ten płynie stąd, że niewątpliwie ruch w nocy jest mniejszy, więc prawdopodobieństwo wypadku w nocy powinno być znacznie mniejsze. Wykresy pokazują jednak, że prawie połowa wypadków zdarza się w ciemności, co implikuje wzrost prawdopodobieństwa wypadku w takich warunkach.
