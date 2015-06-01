@@ -1,5 +1,6 @@
 # 01.06.2015
-- Na za tydzień prezentacja, do 15 min
+- Na za tydzień prezentacja, do 15 min - cel projektu, narzędzia, przeprowadzone analizy
+- Zawartość dokumentacji zgodnie z wytycznymi na stronie
 
 # 25.05.2015
 - Dokument per hipoteza - poukładać wyniki
