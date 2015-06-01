@@ -123,3 +123,7 @@ SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 **Oświetlenie**
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/lighting/lighting.png)
+
+**Rodzaj drogi**  
+
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/road_type.png)
