@@ -45,33 +45,3 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 **Nazwa:** Wypadki a rodzaj drogi  
 **Treść:** Na autostradach będzie mało wypadków, ponieważ są one bezpiecznymi drogami - obowiązuje na nich nieskomplikowany sposób poruszania się, nie ma skrzyżowań, oraz mieszkańcy USA i WB są przyzwyczajeni do częstego korzystania z nich. Ponadto nie poruszają się po nich piesi. Natomiast więcej wypadków może pojawić się na drogach o randze porównywalnej z polskimi krajowymi oraz wojewódzkimi (Principal, Major), ponieważ z jednej strony mogą mieć skomplikowana infrastrukturę co może wymagać więcej umiejętności od kierowców, a z drugiej pozwalają osiągnąć znaczne prędkości. Możliwe jest też zaobserwowanie znacznej ilości wypadków śmiertelnych na drogach drugorzędnych (Minor), ponieważ często na terenach wiejskich ludzie dopuszczają się bardziej brawurowej jazdy i kierowania po spożyciu, gdyż rzadziej można tam spotkać funkcjonariuszy drogówki.
 
-## Weryfikacja hipotez
-
-**Numer:** 5  
-**Nazwa:** Pijani kierowcy a czas  
-**Weryfikacja:**  
-
-Postawiona hipoteza sprawdziła się. Wyraźny wzrost procentowego udziału wypadków spowodowanych przez pijanych kierowców obserwujemy w weekend - zarówno w sobotę jak i w niedzielę jest to ok. 45% a więc bardzo wysoka wartość. Patrząc na rozkład godzinny, widzimy wyraźny stały wzrost aż do godziny 2 gdzie wartość osiąga maksimum w okolicach bardzo wysokiej wartości 68%, który następnie gwałtownie spada aż do minimum w godzinach porannych (8 - 10). W ciągu roku najbardziej wybija się 1 stycznia z wartością ponad 50% oraz święto niepodległości 4 lipca (47%). Nieznaczny wzrost notujemy również pod koniec roku, w okolicach świąt Bożego Narodzenia.
-
-**Numer:** 8  
-**Nazwa:** Liczba wypadków a czas  
-**Weryfikacja:** 
-
-Hipoteza analityczna dotycząca liczby wypadków w czasie w znacznej mierze się potwierdziła. Podzielimy wyniki tej analizy w zależności od rozważanych wymiarów czasowych
-
-### Godzina
-
-Bardzo wyraźnie widać wrost liczby wypadków w godzinach szczytu - w trakcie powrotów z pracy. W Wielkiej Brytanii są to przede wszystkim okolice godziny 16 i 17, w USA godzina 17-18. Widać również kiedy rano ruch się zaczyna wzmagać i jest to w okolicach godziny 7, jednak nie ma tak dużego skoku ilości wypadków dla porannej pory dojazdu do pracy. Może to być związane z faktem że w drodze powrotnej kierowcy są bardziej rozkojarzeni i  zmęczeni niż rano. Porównanie Wielkiej Brytani i USA pokazuje również, że w USA znacznie więcej wypadków zdarza się we wczesnych godzinach nocnych (23 - 2). Powodem takiego stanu rzeczy może być na przykład większy ruch tranzytowy w tych godzinach lub częstszy wybór samochodu jako środka transportu w przypadku późnego powrotu do domu.
-
-###  Miesiąc
-
-Analizując liczbę wypadków w kolejnych miesiącach widzimy znaczne różnice między rozkładem w Wielkiej Brytanii i USA. W Stanach, wyraźne nasilenie ilości wypadków jest w miesiącach wakacyjnych, mimo że można się spodziewać, że warunki pogodowe będą wtedy lepsze. Nasilenie ruchu musi byc znacznie większe w tym czasie, może być też większa brawura kierowców. W Wielkiej Brytanii można bardziej wnioskować o korelacji między warunkami pogodowymi a liczbą wypadków. Okazuje się że najniebezpieczniejsze są październik, listopad i grudzień, kiedy warunki nie są aż tak wymagające jak w styczniu czy w lutym, jednak ludzie nie unikają jazdy samochodem i nie uważają tak bardzo jak w miesiącach ściśle zimowych.
-
-### Dzień tygodnia
-
-Potwierdziła się hipoteza o większej liczbie wypadków w weekend. Jeżeli dodamy wartości liczby wypadków dla piątku, soboty i niedzieli, zarówno dla Wielkiej Brytanii jak i dla USA stanowią one około połowy całkowitej liczby wypadków.
-
-### Dzień
-
-Z analizy rozkładu liczby wypadków na dni w ciągu roku można zidentyfikować niektóre dni wolne. W USA wybija się 4 lipca - dzień niepodległości. Można zauważyć wzrost np przed Halloween czy przed 6.12. Wzrost można obserwować w okolicach  Obserwujemy spadek liczby wypadków w okresie świątecznym, kiedy ludzie mają wolne w pracy i przeważnie spędzają ten czas w domu z rodziną.
-
