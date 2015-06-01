@@ -3,6 +3,7 @@
 - Zawartość dokumentacji zgodnie z wytycznymi na stronie
 - Wykres z procentowym przekraczaniem prędkości
 - Dokumentacja w jednym kawałku
+- Zobaczyć dane z Polski
 
 
 # 25.05.2015
