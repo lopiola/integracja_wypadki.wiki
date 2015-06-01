@@ -1,3 +1,6 @@
+# 01.06.2015
+- Na za tydzień prezentacja, do 15 min
+
 # 25.05.2015
 - Dokument per hipoteza - poukładać wyniki
 - Opisy do każdego z wykresów w wynikach analizy
