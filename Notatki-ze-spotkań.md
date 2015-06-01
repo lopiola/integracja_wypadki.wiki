@@ -1,6 +1,9 @@
 # 01.06.2015
 - Na za tydzień prezentacja, do 15 min - cel projektu, narzędzia, przeprowadzone analizy
 - Zawartość dokumentacji zgodnie z wytycznymi na stronie
+- Wykres z procentowym przekraczaniem prędkości
+- Dokumentacja w jednym kawałku
+
 
 # 25.05.2015
 - Dokument per hipoteza - poukładać wyniki
