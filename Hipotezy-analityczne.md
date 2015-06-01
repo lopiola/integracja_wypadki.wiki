@@ -41,6 +41,10 @@ W ramach analizy, chcemy nie tylko przeanalizować wpływ pojedynczych atrybutó
 **Nazwa:** Wypadki a wiek kierowców  
 **Treść:** Najwięcej wypadków będzie powodowanych przez kierowców młodych ze względu na brawurę i brak doświadczenia.
 
+**Numer:** 10  
+**Nazwa:** Wypadki a rodzaj drogi  
+**Treść:** Na autostradach będzie mało wypadków, ponieważ są one bezpiecznymi drogami - obowiązuje na nich nieskomplikowany sposób poruszania się, nie ma skrzyżowań, oraz mieszkańcy USA i WB są przyzwyczajeni do częstego korzystania z nich. Ponadto nie poruszają się po nich piesi. Natomiast więcej wypadków może pojawić się na drogach o randze porównywalnej z polskimi krajowymi oraz wojewódzkimi (Principal, Major), ponieważ z jednej strony mogą mieć skomplikowana infrastrukturę co może wymagać więcej umiejętności od kierowców, a z drugiej pozwalają osiągnąć znaczne prędkości. Możliwe jest też zaobserwowanie znacznej ilości wypadków śmiertelnych na drogach drugorzędnych (Minor), ponieważ często na terenach wiejskich ludzie dopuszczają się bardziej brawurowej jazdy i kierowania po spożyciu, gdyż rzadziej można tam spotkać funkcjonariuszy drogówki.
+
 ## Weryfikacja hipotez
 
 **Numer:** 5  
