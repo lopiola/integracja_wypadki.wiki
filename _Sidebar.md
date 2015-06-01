@@ -15,5 +15,6 @@
        * [Hipoteza 6](Hipoteza-6)
        * [Hipoteza 8](Hipoteza-8)
        * [Hipoteza 9](Hipoteza-9)
+       * [Hipoteza 10](Hipoteza-10)
    * [Wyniki analiz](Wyniki-analiz)
 2. [Notatki ze spotkań](Notatki-ze-spotkań)
