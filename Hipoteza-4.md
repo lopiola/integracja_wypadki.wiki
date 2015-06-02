@@ -6,3 +6,15 @@
 
 ## Wyniki związane z hipotezą
 
+Procent wypadków, w których przekroczono prędkość w różnych warunkach
+
+warunki         |     procent
+----------------|--------------
+wszystkie	|	17.79
+deszcz		|	12.60
+śnieg		|	6.50
+mgła		|	14.76
+ciemność	|	19.83
+
+
+## Weryfikacja i wnioski
