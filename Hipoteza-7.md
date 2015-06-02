@@ -6,4 +6,7 @@
 
 ## Wyniki związane z hipotezą
 
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/pedestrians/pedestrians.png)
+
+
 ## Weryfikacja i wnioski
