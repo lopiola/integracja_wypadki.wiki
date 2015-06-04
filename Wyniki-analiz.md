@@ -120,6 +120,8 @@ SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_day_of_year.png)
 
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/speed/speed_exceeded_by_percent.png)
+
 **Oświetlenie**
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/lighting/lighting.png)
@@ -127,3 +129,18 @@ SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 **Rodzaj drogi**  
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/road_type.png)
+
+** Piesi **
+![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/pedestrians/pedestrians.png)
+
+Wypadki z udziałem pieszych w warunkach ograniczających widoczność.
+
+warunki         |       procent
+----------------|---------------------
+wszystkie	|	16.36
+deszcz		|	17.10
+śnieg		|	10.37
+mgła		|	13.72
+ciemność	|	21.51
+
+** 
