@@ -15,3 +15,5 @@ ciemność	|	21.510070553
 
 
 ## Weryfikacja i wnioski
+
+Można powiedzieć iż hipoteza potwierdziła się częściowo. Widzimy wyższy procent wypadków z pieszymi w przypadku deszczu oraz ciemności. Szczególnie ta druga pokazuje konieczność edukowania ludzi co do elementów odblaskowych. Ciekawa jest dużo niższa wartość dla śniegu i mgły. Może być to związane z wzmożoną ostrożnością kierowców w takich warunkach oraz rzadszym wychodzeniem pieszych na drogę, szczególnie kiedy pada śnieg. W deszczu nie obserwujemy jednak tego efektu, a piesi są mniej widoczni, stąd już wzrost w warunkach deszczowych. 
