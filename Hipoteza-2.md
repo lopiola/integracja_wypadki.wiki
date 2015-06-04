@@ -7,11 +7,11 @@
 ## Wyniki związane z hipotezą
 warunki         |       procent
 ----------------|---------------------
-wszystkie	|	16.3674555298
-deszcz		|	17.1049644647
-śnieg		|	10.3729558022
-mgła		|	13.7217140106
-ciemność	|	21.510070553
+wszystkie	|	16.36
+deszcz		|	17.10
+śnieg		|	10.37
+mgła		|	13.72
+ciemność	|	21.51
 
 
 ## Weryfikacja i wnioski
