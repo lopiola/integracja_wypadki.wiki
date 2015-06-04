@@ -130,7 +130,8 @@ SRWF | 0 | 0,00% | 0 | 0,00% | 0 | 0,00% |
 
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/statistics/road_type.png)
 
-** Piesi **
+**Piesi**
+
 ![](https://raw.githubusercontent.com/lopiola/integracja_wypadki/master/hipotheses/pedestrians/pedestrians.png)
 
 Wypadki z udziałem pieszych w warunkach ograniczających widoczność.
@@ -142,5 +143,3 @@ deszcz		|	17.10
 śnieg		|	10.37
 mgła		|	13.72
 ciemność	|	21.51
-
-** 
