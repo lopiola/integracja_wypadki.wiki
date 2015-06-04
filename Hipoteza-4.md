@@ -18,3 +18,7 @@ ciemność	|	19.83
 
 
 ## Weryfikacja i wnioski
+
+Hipoteza znajduje zdecydowane potwierdzenie w danych. Najbardziej drastyczny (trzykrotny) spadek udziału wypadków z przekroczeniem prędkości obserwujemy, gdy pada śnieg. Trudne warunki na drodze wymuszają często jazdę dużo poniżej ograniczenia i powodują zwiększenie ostrożności u kierowców.
+
+Ciekawy jest pzrost udziału wypadków z przekroczeniem prędkości w nocy. Jest to prawdopodobnie spowodowane faktem, że w nocy na drogach jest pusto. Jeżeli nie ma innych czynników ograniczających widoczność, kierowcy czują się na drodze pewniej i jadą szybciej. 
